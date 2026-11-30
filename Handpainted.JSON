@@ -1,0 +1,3118 @@
+{
+  "name": "Hand Painted Icon (Full)",
+  "description": "Design by Semporia - full set",
+  "icons": [
+    {
+      "name": "Universal_Airport",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Airport.png"
+    },
+    {
+      "name": "Universal_Alibaba",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Alibaba.png"
+    },
+    {
+      "name": "Universal_Auto_Speed",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Auto_Speed.png"
+    },
+    {
+      "name": "Universal_Available",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Available.png"
+    },
+    {
+      "name": "Universal_BiliBili",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/BiliBili.png"
+    },
+    {
+      "name": "Universal_Carrier",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Carrier.png"
+    },
+    {
+      "name": "Universal_Clubhouse",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Clubhouse.png"
+    },
+    {
+      "name": "Universal_DingTalk",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/DingTalk.png"
+    },
+    {
+      "name": "Universal_Final",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Final.png"
+    },
+    {
+      "name": "Universal_Game",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Game.png"
+    },
+    {
+      "name": "Universal_KittyLink",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/KittyLink.png"
+    },
+    {
+      "name": "Universal_Map",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Map.png"
+    },
+    {
+      "name": "Universal_Microsoft",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Microsoft.png"
+    },
+    {
+      "name": "Universal_NetEase",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/NetEase.png"
+    },
+    {
+      "name": "Universal_NetEase_Music",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/NetEase_Music.png"
+    },
+    {
+      "name": "Universal_Netflix",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Netflix.png"
+    },
+    {
+      "name": "Universal_Oracle",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Oracle.png"
+    },
+    {
+      "name": "Universal_Reject",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Reject.png"
+    },
+    {
+      "name": "Universal_RoundRobin",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/RoundRobin.png"
+    },
+    {
+      "name": "Universal_SSID",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/SSID.png"
+    },
+    {
+      "name": "Universal_Select",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Select.png"
+    },
+    {
+      "name": "Universal_Speedtest",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Speedtest.png"
+    },
+    {
+      "name": "Universal_Steam",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Steam.png"
+    },
+    {
+      "name": "Universal_Streaming",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Streaming.png"
+    },
+    {
+      "name": "Universal_StreamingSE",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/StreamingSE.png"
+    },
+    {
+      "name": "Universal_TAG",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/TAG.png"
+    },
+    {
+      "name": "Universal_Tencent",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Tencent.png"
+    },
+    {
+      "name": "Universal_TencentVideo",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/TencentVideo.png"
+    },
+    {
+      "name": "Universal_Video",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Video.png"
+    },
+    {
+      "name": "Universal_WeChat",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/WeChat.png"
+    },
+    {
+      "name": "Universal_XiaoHongShu",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/XiaoHongShu.png"
+    },
+    {
+      "name": "Universal_YTOO",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/YTOO.png"
+    },
+    {
+      "name": "Universal_Zoom",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Zoom.png"
+    },
+    {
+      "name": "Google_Suite_Account",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Account.png"
+    },
+    {
+      "name": "Google_Suite_Admin",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Admin.png"
+    },
+    {
+      "name": "Google_Suite_Adwords",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Adwords.png"
+    },
+    {
+      "name": "Google_Suite_Browser",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Browser.png"
+    },
+    {
+      "name": "Google_Suite_Business",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Business.png"
+    },
+    {
+      "name": "Google_Suite_Calendar",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Calendar.png"
+    },
+    {
+      "name": "Google_Suite_Docs",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Docs.png"
+    },
+    {
+      "name": "Google_Suite_Drive",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Drive.png"
+    },
+    {
+      "name": "Google_Suite_Forms",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Forms.png"
+    },
+    {
+      "name": "Google_Suite_Gmail",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Gmail.png"
+    },
+    {
+      "name": "Google_Suite_Google",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Google.png"
+    },
+    {
+      "name": "Google_Suite_Google_Maps",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Google_Maps.png"
+    },
+    {
+      "name": "Google_Suite_Google_Plus",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Google_Plus.png"
+    },
+    {
+      "name": "Google_Suite_Hangouts",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Hangouts.png"
+    },
+    {
+      "name": "Google_Suite_News",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/News.png"
+    },
+    {
+      "name": "Google_Suite_Photos",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Photos.png"
+    },
+    {
+      "name": "Google_Suite_PlayStore",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/PlayStore.png"
+    },
+    {
+      "name": "Google_Suite_Sheets",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Sheets.png"
+    },
+    {
+      "name": "Google_Suite_Slides",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Slides.png"
+    },
+    {
+      "name": "Google_Suite_Translate",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Translate.png"
+    },
+    {
+      "name": "Google_Suite_Vault",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Vault.png"
+    },
+    {
+      "name": "Google_Suite_Voice",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Voice.png"
+    },
+    {
+      "name": "Google_Suite_YouTube",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/YouTube.png"
+    },
+    {
+      "name": "Social_Media_Air_Bnb",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Air_Bnb.png"
+    },
+    {
+      "name": "Social_Media_Amazon",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Amazon.png"
+    },
+    {
+      "name": "Social_Media_Apple",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Apple.png"
+    },
+    {
+      "name": "Social_Media_Badoo",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Badoo.png"
+    },
+    {
+      "name": "Social_Media_Bebo",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Bebo.png"
+    },
+    {
+      "name": "Social_Media_Behance",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Behance.png"
+    },
+    {
+      "name": "Social_Media_Buzznet",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Buzznet.png"
+    },
+    {
+      "name": "Social_Media_Classmates",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Classmates.png"
+    },
+    {
+      "name": "Social_Media_Daily_Motion",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Daily_Motion.png"
+    },
+    {
+      "name": "Social_Media_Delicious",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Delicious.png"
+    },
+    {
+      "name": "Social_Media_Diaspora",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Diaspora.png"
+    },
+    {
+      "name": "Social_Media_Dots",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Dots.png"
+    },
+    {
+      "name": "Social_Media_Dribbble",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Dribbble.png"
+    },
+    {
+      "name": "Social_Media_Ello",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Ello.png"
+    },
+    {
+      "name": "Social_Media_Etsy",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Etsy.png"
+    },
+    {
+      "name": "Social_Media_Facebook",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Facebook.png"
+    },
+    {
+      "name": "Social_Media_FilmAffinity",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/FilmAffinity.png"
+    },
+    {
+      "name": "Social_Media_Flickr",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Flickr.png"
+    },
+    {
+      "name": "Social_Media_Foursquare",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Foursquare.png"
+    },
+    {
+      "name": "Social_Media_GitHub",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/GitHub.png"
+    },
+    {
+      "name": "Social_Media_Google_Plus",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Google_Plus.png"
+    },
+    {
+      "name": "Social_Media_Hi5",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Hi5.png"
+    },
+    {
+      "name": "Social_Media_Howcast",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Howcast.png"
+    },
+    {
+      "name": "Social_Media_Instagram",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Instagram.png"
+    },
+    {
+      "name": "Social_Media_Kickstarter",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Kickstarter.png"
+    },
+    {
+      "name": "Social_Media_Lastfm",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Lastfm.png"
+    },
+    {
+      "name": "Social_Media_Line",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Line.png"
+    },
+    {
+      "name": "Social_Media_Linkedin",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Linkedin.png"
+    },
+    {
+      "name": "Social_Media_LiveJournal",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/LiveJournal.png"
+    },
+    {
+      "name": "Social_Media_Medium",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Medium.png"
+    },
+    {
+      "name": "Social_Media_Meetup",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Meetup.png"
+    },
+    {
+      "name": "Social_Media_Meta",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Meta.png"
+    },
+    {
+      "name": "Social_Media_Myspace",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Myspace.png"
+    },
+    {
+      "name": "Social_Media_NextDoor",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/NextDoor.png"
+    },
+    {
+      "name": "Social_Media_Path",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Path.png"
+    },
+    {
+      "name": "Social_Media_Paypal",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Paypal.png"
+    },
+    {
+      "name": "Social_Media_Periscope",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Periscope.png"
+    },
+    {
+      "name": "Social_Media_Pinterest",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Pinterest.png"
+    },
+    {
+      "name": "Social_Media_Quora",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Quora.png"
+    },
+    {
+      "name": "Social_Media_Reddit",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Reddit.png"
+    },
+    {
+      "name": "Social_Media_RenRen",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/RenRen.png"
+    },
+    {
+      "name": "Social_Media_ReverbNation",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/ReverbNation.png"
+    },
+    {
+      "name": "Social_Media_Sina_Weibo",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Sina_Weibo.png"
+    },
+    {
+      "name": "Social_Media_Skype",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Skype.png"
+    },
+    {
+      "name": "Social_Media_Skyrock",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Skyrock.png"
+    },
+    {
+      "name": "Social_Media_Snapchat",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Snapchat.png"
+    },
+    {
+      "name": "Social_Media_Snapfish",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Snapfish.png"
+    },
+    {
+      "name": "Social_Media_SoundCloud",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/SoundCloud.png"
+    },
+    {
+      "name": "Social_Media_Spotify",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Spotify.png"
+    },
+    {
+      "name": "Social_Media_StumbleUpon",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/StumbleUpon.png"
+    },
+    {
+      "name": "Social_Media_Tagged",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Tagged.png"
+    },
+    {
+      "name": "Social_Media_Taringa",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Taringa.png"
+    },
+    {
+      "name": "Social_Media_Telegram",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Telegram.png"
+    },
+    {
+      "name": "Social_Media_TikTok",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/TikTok.png"
+    },
+    {
+      "name": "Social_Media_Tinder",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Tinder.png"
+    },
+    {
+      "name": "Social_Media_Tout",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Tout.png"
+    },
+    {
+      "name": "Social_Media_TripAdvisor",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/TripAdvisor.png"
+    },
+    {
+      "name": "Social_Media_Tumblr",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Tumblr.png"
+    },
+    {
+      "name": "Social_Media_Twitter",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Twitter.png"
+    },
+    {
+      "name": "Social_Media_Uber",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Uber.png"
+    },
+    {
+      "name": "Social_Media_VK",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/VK.png"
+    },
+    {
+      "name": "Social_Media_Viadeo",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Viadeo.png"
+    },
+    {
+      "name": "Social_Media_Vimeo",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Vimeo.png"
+    },
+    {
+      "name": "Social_Media_We_Heart_It",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/We_Heart_It.png"
+    },
+    {
+      "name": "Social_Media_WhatsApp",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/WhatsApp.png"
+    },
+    {
+      "name": "Social_Media_XING",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/XING.png"
+    },
+    {
+      "name": "Social_Media_Yelp",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Yelp.png"
+    },
+    {
+      "name": "Social_Media_YouTube",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/YouTube.png"
+    },
+    {
+      "name": "Social_Media_deviantART",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/deviantART.png"
+    },
+    {
+      "name": "Accommodation_Airplane",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Airplane.png"
+    },
+    {
+      "name": "Accommodation_Availability",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Availability.png"
+    },
+    {
+      "name": "Accommodation_Barbershop_Pole",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Barbershop_Pole.png"
+    },
+    {
+      "name": "Accommodation_Bathrobe",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Bathrobe.png"
+    },
+    {
+      "name": "Accommodation_Bathtub",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Bathtub.png"
+    },
+    {
+      "name": "Accommodation_Bell_Boy",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Bell_Boy.png"
+    },
+    {
+      "name": "Accommodation_Breakfast",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Breakfast.png"
+    },
+    {
+      "name": "Accommodation_Car_Parking",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Car_Parking.png"
+    },
+    {
+      "name": "Accommodation_Cctv_Camera",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Cctv_Camera.png"
+    },
+    {
+      "name": "Accommodation_Champagne",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Champagne.png"
+    },
+    {
+      "name": "Accommodation_Charging",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Charging.png"
+    },
+    {
+      "name": "Accommodation_Clothes_Hanger",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Clothes_Hanger.png"
+    },
+    {
+      "name": "Accommodation_Coffee_Pot",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Coffee_Pot.png"
+    },
+    {
+      "name": "Accommodation_Credit_Card",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Credit_Card.png"
+    },
+    {
+      "name": "Accommodation_Do_Not_Disturb",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Do_Not_Disturb.png"
+    },
+    {
+      "name": "Accommodation_Double_Bed",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Double_Bed.png"
+    },
+    {
+      "name": "Accommodation_Dumbbell",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Dumbbell.png"
+    },
+    {
+      "name": "Accommodation_Fire_Extinguisher",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Fire_Extinguisher.png"
+    },
+    {
+      "name": "Accommodation_Food_Tray",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Food_Tray.png"
+    },
+    {
+      "name": "Accommodation_Free_Wifi",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Free_Wifi.png"
+    },
+    {
+      "name": "Accommodation_Hair_Dryer",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Hair_Dryer.png"
+    },
+    {
+      "name": "Accommodation_Hotel",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Hotel.png"
+    },
+    {
+      "name": "Accommodation_Hotel_Bell",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Hotel_Bell.png"
+    },
+    {
+      "name": "Accommodation_Hotel_Sign",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Hotel_Sign.png"
+    },
+    {
+      "name": "Accommodation_Luggage",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Luggage.png"
+    },
+    {
+      "name": "Accommodation_Luggage_Cart",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Luggage_Cart.png"
+    },
+    {
+      "name": "Accommodation_Map",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Map.png"
+    },
+    {
+      "name": "Accommodation_Money_Exchange",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Money_Exchange.png"
+    },
+    {
+      "name": "Accommodation_No_Smoking",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/No_Smoking.png"
+    },
+    {
+      "name": "Accommodation_Occupied",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Occupied.png"
+    },
+    {
+      "name": "Accommodation_Online_Booking",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Online_Booking.png"
+    },
+    {
+      "name": "Accommodation_Passport",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Passport.png"
+    },
+    {
+      "name": "Accommodation_Receptionist",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Receptionist.png"
+    },
+    {
+      "name": "Accommodation_Restaurant",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Restaurant.png"
+    },
+    {
+      "name": "Accommodation_Review",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Review.png"
+    },
+    {
+      "name": "Accommodation_Room_Key",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Room_Key.png"
+    },
+    {
+      "name": "Accommodation_Shower",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Shower.png"
+    },
+    {
+      "name": "Accommodation_Slippers",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Slippers.png"
+    },
+    {
+      "name": "Accommodation_Sofa",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Sofa.png"
+    },
+    {
+      "name": "Accommodation_Spa",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Spa.png"
+    },
+    {
+      "name": "Accommodation_Taxi",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Taxi.png"
+    },
+    {
+      "name": "Accommodation_Tea_Mug",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Tea_Mug.png"
+    },
+    {
+      "name": "Accommodation_Toilet",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Toilet.png"
+    },
+    {
+      "name": "Accommodation_Toothbrush",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Toothbrush.png"
+    },
+    {
+      "name": "Accommodation_Towel",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Towel.png"
+    },
+    {
+      "name": "Accommodation_Tv_Screen",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Tv_Screen.png"
+    },
+    {
+      "name": "Accommodation_Washing_Machine",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Accommodation/Washing_Machine.png"
+    },
+    {
+      "name": "Fitness_Alarm",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Alarm.png"
+    },
+    {
+      "name": "Fitness_Bag",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Bag.png"
+    },
+    {
+      "name": "Fitness_Bandage",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Bandage.png"
+    },
+    {
+      "name": "Fitness_Bench_Press",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Bench_Press.png"
+    },
+    {
+      "name": "Fitness_Book",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Book.png"
+    },
+    {
+      "name": "Fitness_Bra",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Bra.png"
+    },
+    {
+      "name": "Fitness_Calendar",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Calendar.png"
+    },
+    {
+      "name": "Fitness_Chat",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Chat.png"
+    },
+    {
+      "name": "Fitness_Dumbbell",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Dumbbell.png"
+    },
+    {
+      "name": "Fitness_Expander",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Expander.png"
+    },
+    {
+      "name": "Fitness_Fitness_Ball",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Fitness_Ball.png"
+    },
+    {
+      "name": "Fitness_Gloves",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Gloves.png"
+    },
+    {
+      "name": "Fitness_Gym",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Gym.png"
+    },
+    {
+      "name": "Fitness_Gymnastic_Rings",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Gymnastic_Rings.png"
+    },
+    {
+      "name": "Fitness_Healthy",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Healthy.png"
+    },
+    {
+      "name": "Fitness_Invoice",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Invoice.png"
+    },
+    {
+      "name": "Fitness_Location",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Location.png"
+    },
+    {
+      "name": "Fitness_Locker",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Locker.png"
+    },
+    {
+      "name": "Fitness_Mannequin",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Mannequin.png"
+    },
+    {
+      "name": "Fitness_Mat",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Mat.png"
+    },
+    {
+      "name": "Fitness_Measure",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Measure.png"
+    },
+    {
+      "name": "Fitness_Monitor",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Monitor.png"
+    },
+    {
+      "name": "Fitness_Music_Player",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Music_Player.png"
+    },
+    {
+      "name": "Fitness_Note",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Note.png"
+    },
+    {
+      "name": "Fitness_Notepad",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Notepad.png"
+    },
+    {
+      "name": "Fitness_Protein",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Protein.png"
+    },
+    {
+      "name": "Fitness_Rope",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Rope.png"
+    },
+    {
+      "name": "Fitness_Scales",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Scales.png"
+    },
+    {
+      "name": "Fitness_Short",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Short.png"
+    },
+    {
+      "name": "Fitness_Shower",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Shower.png"
+    },
+    {
+      "name": "Fitness_Signboard",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Signboard.png"
+    },
+    {
+      "name": "Fitness_Slim",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Slim.png"
+    },
+    {
+      "name": "Fitness_Smartwatch",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Smartwatch.png"
+    },
+    {
+      "name": "Fitness_Sneaker",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Sneaker.png"
+    },
+    {
+      "name": "Fitness_Speed_Bag",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Speed_Bag.png"
+    },
+    {
+      "name": "Fitness_Sportsman",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Sportsman.png"
+    },
+    {
+      "name": "Fitness_Sportswoman",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Sportswoman.png"
+    },
+    {
+      "name": "Fitness_Stopwatch",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Stopwatch.png"
+    },
+    {
+      "name": "Fitness_Syringe",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Syringe.png"
+    },
+    {
+      "name": "Fitness_Tank_Top",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Tank_Top.png"
+    },
+    {
+      "name": "Fitness_Towels",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Towels.png"
+    },
+    {
+      "name": "Fitness_Treadmill",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Treadmill.png"
+    },
+    {
+      "name": "Fitness_Trellis",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Trellis.png"
+    },
+    {
+      "name": "Fitness_Water",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Water.png"
+    },
+    {
+      "name": "Fitness_Water_Bottle",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Water_Bottle.png"
+    },
+    {
+      "name": "Fitness_Weight",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Weight.png"
+    },
+    {
+      "name": "Fitness_Work_Out",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Fitness/Work_Out.png"
+    },
+    {
+      "name": "Food-Delivery_24_Hours",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/24_Hours.png"
+    },
+    {
+      "name": "Food-Delivery_Burger",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Burger.png"
+    },
+    {
+      "name": "Food-Delivery_Cashless_Payment",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Cashless_Payment.png"
+    },
+    {
+      "name": "Food-Delivery_Checkout",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Checkout.png"
+    },
+    {
+      "name": "Food-Delivery_Chicken_Bucket",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Chicken_Bucket.png"
+    },
+    {
+      "name": "Food-Delivery_Coffee_Cups",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Coffee_Cups.png"
+    },
+    {
+      "name": "Food-Delivery_Coffee_Shop",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Coffee_Shop.png"
+    },
+    {
+      "name": "Food-Delivery_Courier",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Courier.png"
+    },
+    {
+      "name": "Food-Delivery_Customer_Service",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Customer_Service.png"
+    },
+    {
+      "name": "Food-Delivery_Deliver",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Deliver.png"
+    },
+    {
+      "name": "Food-Delivery_Delivery",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Delivery.png"
+    },
+    {
+      "name": "Food-Delivery_Delivery_Bike",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Delivery_Bike.png"
+    },
+    {
+      "name": "Food-Delivery_Delivery_Courier",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Delivery_Courier.png"
+    },
+    {
+      "name": "Food-Delivery_Delivery_Man",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Delivery_Man.png"
+    },
+    {
+      "name": "Food-Delivery_Delivery_Truck",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Delivery_Truck.png"
+    },
+    {
+      "name": "Food-Delivery_Discount_Voucher",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Discount_Voucher.png"
+    },
+    {
+      "name": "Food-Delivery_Door_Delivery",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Door_Delivery.png"
+    },
+    {
+      "name": "Food-Delivery_Fast_Food",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Fast_Food.png"
+    },
+    {
+      "name": "Food-Delivery_Food_Delivery",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Food_Delivery.png"
+    },
+    {
+      "name": "Food-Delivery_Food_Pack",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Food_Pack.png"
+    },
+    {
+      "name": "Food-Delivery_Food_Tray",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Food_Tray.png"
+    },
+    {
+      "name": "Food-Delivery_French_Fries",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/French_Fries.png"
+    },
+    {
+      "name": "Food-Delivery_Online_Order",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Online_Order.png"
+    },
+    {
+      "name": "Food-Delivery_Online_Store",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Online_Store.png"
+    },
+    {
+      "name": "Food-Delivery_Order_Food",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Order_Food.png"
+    },
+    {
+      "name": "Food-Delivery_Pizza",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Pizza.png"
+    },
+    {
+      "name": "Food-Delivery_Rating",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Rating.png"
+    },
+    {
+      "name": "Food-Delivery_Restaurant",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Restaurant.png"
+    },
+    {
+      "name": "Food-Delivery_Rice",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Rice.png"
+    },
+    {
+      "name": "Food-Delivery_Shopping_Cart",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Shopping_Cart.png"
+    },
+    {
+      "name": "Food-Delivery_Smartphone",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Smartphone.png"
+    },
+    {
+      "name": "Food-Delivery_Soft_Drink",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Soft_Drink.png"
+    },
+    {
+      "name": "Food-Delivery_Tracking",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Tracking.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Abkhazia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Abkhazia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Afghanistan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Afghanistan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Aland_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Aland_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Albania",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Albania.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Algeria",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Algeria.png"
+    },
+    {
+      "name": "Rounded_Rectangle_American_Samoa",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/American_Samoa.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Andorra",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Andorra.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Angola",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Angola.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Anguilla",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Anguilla.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Antigua_And_Barbuda",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Antigua_And_Barbuda.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Argentina",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Argentina.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Armenia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Armenia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Aruba",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Aruba.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Australia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Australia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Austria",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Austria.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Azerbaijan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Azerbaijan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Azores_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Azores_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Bahamas",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Bahamas.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Bahrain",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Bahrain.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Balearic_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Balearic_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Bangladesh",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Bangladesh.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Barbados",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Barbados.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Basque_Country",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Basque_Country.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Belarus",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Belarus.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Belgium",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Belgium.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Belize",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Belize.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Benin",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Benin.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Bermuda",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Bermuda.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Bhutan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Bhutan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Bolivia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Bolivia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Bonaire",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Bonaire.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Bosnia_And_Herzegovina",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Bosnia_And_Herzegovina.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Botswana",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Botswana.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Brazil",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Brazil.png"
+    },
+    {
+      "name": "Rounded_Rectangle_British_Columbia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/British_Columbia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_British_Indian_Ocean_Territory",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/British_Indian_Ocean_Territory.png"
+    },
+    {
+      "name": "Rounded_Rectangle_British_Virgin_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/British_Virgin_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Brunei",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Brunei.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Bulgaria",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Bulgaria.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Burkina_Faso",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Burkina_Faso.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Burundi",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Burundi.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Cambodia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Cambodia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Cameroon",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Cameroon.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Canada",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Canada.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Canary_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Canary_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Cape_Verde",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Cape_Verde.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Cayman_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Cayman_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Central_African_Republic",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Central_African_Republic.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Ceuta",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Ceuta.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Chad",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Chad.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Chile",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Chile.png"
+    },
+    {
+      "name": "Rounded_Rectangle_China",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/China.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Christmas_Island",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Christmas_Island.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Cocos_Island",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Cocos_Island.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Colombia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Colombia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Comoros",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Comoros.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Cook_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Cook_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Corsica",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Corsica.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Costa_Rica",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Costa_Rica.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Croatia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Croatia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Cuba",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Cuba.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Curacao",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Curacao.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Cyprus",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Cyprus.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Czech_Republic",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Czech_Republic.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Democratic_Republic_Of_Congo",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Democratic_Republic_Of_Congo.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Denmark",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Denmark.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Djibouti",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Djibouti.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Dominica",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Dominica.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Dominican_Republic",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Dominican_Republic.png"
+    },
+    {
+      "name": "Rounded_Rectangle_East_Timor",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/East_Timor.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Ecuador",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Ecuador.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Egypt",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Egypt.png"
+    },
+    {
+      "name": "Rounded_Rectangle_El_Salvador",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/El_Salvador.png"
+    },
+    {
+      "name": "Rounded_Rectangle_England",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/England.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Equatorial_Guinea",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Equatorial_Guinea.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Eritrea",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Eritrea.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Estonia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Estonia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Ethiopia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Ethiopia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_European_Union",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/European_Union.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Falkland_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Falkland_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Faroe_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Faroe_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Fiji",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Fiji.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Finland",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Finland.png"
+    },
+    {
+      "name": "Rounded_Rectangle_France",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/France.png"
+    },
+    {
+      "name": "Rounded_Rectangle_French_Polynesia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/French_Polynesia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Gabon",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Gabon.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Galapagos_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Galapagos_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Gambia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Gambia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Georgia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Georgia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Germany",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Germany.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Ghana",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Ghana.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Gibraltar",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Gibraltar.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Greece",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Greece.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Greenland",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Greenland.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Grenada",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Grenada.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Guam",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Guam.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Guatemala",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Guatemala.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Guinea",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Guinea.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Guinea_Bissau",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Guinea_Bissau.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Guyana",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Guyana.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Haiti",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Haiti.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Hawaii",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Hawaii.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Honduras",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Honduras.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Hong_Kong",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Hong_Kong.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Hungary",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Hungary.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Iceland",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Iceland.png"
+    },
+    {
+      "name": "Rounded_Rectangle_India",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/India.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Indonesia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Indonesia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Iran",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Iran.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Iraq",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Iraq.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Ireland",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Ireland.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Isle_Of_Man",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Isle_Of_Man.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Israel",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Israel.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Italy",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Italy.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Ivory_Coast",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Ivory_Coast.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Jamaica",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Jamaica.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Japan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Japan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Jersey",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Jersey.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Jordan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Jordan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Kazakhstan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Kazakhstan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Kenya",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Kenya.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Kiribati",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Kiribati.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Kosovo",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Kosovo.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Kuwait",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Kuwait.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Kyrgyzstan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Kyrgyzstan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Laos",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Laos.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Latvia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Latvia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Lebanon",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Lebanon.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Lesotho",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Lesotho.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Liberia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Liberia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Libya",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Libya.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Liechtenstein",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Liechtenstein.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Lithuania",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Lithuania.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Luxembourg",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Luxembourg.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Macao",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Macao.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Madagascar",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Madagascar.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Madeira",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Madeira.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Malasya",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Malasya.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Malawi",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Malawi.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Maldives",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Maldives.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Mali",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Mali.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Malta",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Malta.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Marshall_Island",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Marshall_Island.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Martinique",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Martinique.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Mauritania",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Mauritania.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Mauritius",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Mauritius.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Melilla",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Melilla.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Mexico",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Mexico.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Micronesia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Micronesia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Moldova",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Moldova.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Monaco",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Monaco.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Mongolia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Mongolia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Montenegro",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Montenegro.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Montserrat",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Montserrat.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Morocco",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Morocco.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Mozambique",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Mozambique.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Myanmar",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Myanmar.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Nagorno_Karabakh_Republic",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Nagorno_Karabakh_Republic.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Namibia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Namibia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Nauru",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Nauru.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Nepal",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Nepal.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Netherlands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Netherlands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_New_Zealand",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/New_Zealand.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Nicaragua",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Nicaragua.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Niger",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Niger.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Nigeria",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Nigeria.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Niue",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Niue.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Norfolk_Island",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Norfolk_Island.png"
+    },
+    {
+      "name": "Rounded_Rectangle_North_Korea",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/North_Korea.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Northern_Cyprus",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Northern_Cyprus.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Northern_Marianas_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Northern_Marianas_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Norway",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Norway.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Oman",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Oman.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Ossetia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Ossetia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Otan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Otan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Pakistan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Pakistan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Palau",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Palau.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Palestine",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Palestine.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Panama",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Panama.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Papua_New_Guinea",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Papua_New_Guinea.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Paraguay",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Paraguay.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Peru",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Peru.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Philippines",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Philippines.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Pitcairn_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Pitcairn_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Portugal",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Portugal.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Puerto_Rico",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Puerto_Rico.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Qatar",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Qatar.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Rapa_Nui",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Rapa_Nui.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Republic_Of_Macedonia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Republic_Of_Macedonia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Republic_Of_Poland",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Republic_Of_Poland.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Republic_Of_The_Congo",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Republic_Of_The_Congo.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Romania",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Romania.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Russia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Russia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Rwanda",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Rwanda.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Saba_Island",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Saba_Island.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sahrawi_Arab_Democratic_Republic",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Sahrawi_Arab_Democratic_Republic.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Saint_Kitts_And_Nevis",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Saint_Kitts_And_Nevis.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Samoa",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Samoa.png"
+    },
+    {
+      "name": "Rounded_Rectangle_San_Marino",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/San_Marino.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sao_Tome_And_Prince",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Sao_Tome_And_Prince.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sardinia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Sardinia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Saudi_Arabia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Saudi_Arabia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Scotland",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Scotland.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Senegal",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Senegal.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Serbia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Serbia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Seychelles",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Seychelles.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sicily",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Sicily.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sierra_Leone",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Sierra_Leone.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Singapore",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Singapore.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sint_Eustatius",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Sint_Eustatius.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sint_Maarten",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Sint_Maarten.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Slovakia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Slovakia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Slovenia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Slovenia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Solomon_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Solomon_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Somalia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Somalia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Somaliland",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Somaliland.png"
+    },
+    {
+      "name": "Rounded_Rectangle_South_Africa",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/South_Africa.png"
+    },
+    {
+      "name": "Rounded_Rectangle_South_Korea",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/South_Korea.png"
+    },
+    {
+      "name": "Rounded_Rectangle_South_Sudan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/South_Sudan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Spain",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Spain.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sri_Lanka",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Sri_Lanka.png"
+    },
+    {
+      "name": "Rounded_Rectangle_St_Barts",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/St_Barts.png"
+    },
+    {
+      "name": "Rounded_Rectangle_St_Lucia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/St_Lucia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_St_Vincent_And_The_Grenadines",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/St_Vincent_And_The_Grenadines.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sudan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Sudan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Suriname",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Suriname.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Swaziland",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Swaziland.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sweden",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Sweden.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Switzerland",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Switzerland.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Syria",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Syria.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Taiwan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Taiwan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Tajikistan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Tajikistan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Tanzania",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Tanzania.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Thailand",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Thailand.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Tibet",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Tibet.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Togo",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Togo.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Tokelau",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Tokelau.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Tonga",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Tonga.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Transnistria",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Transnistria.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Trinidad_And_Tobago",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Trinidad_And_Tobago.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Tunisia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Tunisia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Turkey",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Turkey.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Turkmenistan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Turkmenistan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Turks_And_Caicos",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Turks_And_Caicos.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Tuvalu",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Tuvalu.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Uganda",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Uganda.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Ukraine",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Ukraine.png"
+    },
+    {
+      "name": "Rounded_Rectangle_United_Arab_Emirates",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/United_Arab_Emirates.png"
+    },
+    {
+      "name": "Rounded_Rectangle_United_Kingdom",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/United_Kingdom.png"
+    },
+    {
+      "name": "Rounded_Rectangle_United_Nations",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/United_Nations.png"
+    },
+    {
+      "name": "Rounded_Rectangle_United_States",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/United_States.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Uruguay",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Uruguay.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Uzbekistn",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Uzbekistn.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Vanuatu",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Vanuatu.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Vatican_City",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Vatican_City.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Venezuela",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Venezuela.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Vietnam",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Vietnam.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Virgin_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Virgin_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Wales",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Wales.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Yemen",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Yemen.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Zambia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Zambia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Zimbabwe",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Zimbabwe.png"
+    },
+    {
+      "name": "Rectangular_Abkhazia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Abkhazia.png"
+    },
+    {
+      "name": "Rectangular_Afghanistan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Afghanistan.png"
+    },
+    {
+      "name": "Rectangular_Aland_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Aland_Islands.png"
+    },
+    {
+      "name": "Rectangular_Albania",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Albania.png"
+    },
+    {
+      "name": "Rectangular_Algeria",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Algeria.png"
+    },
+    {
+      "name": "Rectangular_American_Samoa",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/American_Samoa.png"
+    },
+    {
+      "name": "Rectangular_Andorra",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Andorra.png"
+    },
+    {
+      "name": "Rectangular_Angola",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Angola.png"
+    },
+    {
+      "name": "Rectangular_Anguilla",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Anguilla.png"
+    },
+    {
+      "name": "Rectangular_Antigua_And_Barbuda",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Antigua_And_Barbuda.png"
+    },
+    {
+      "name": "Rectangular_Argentina",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Argentina.png"
+    },
+    {
+      "name": "Rectangular_Armenia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Armenia.png"
+    },
+    {
+      "name": "Rectangular_Aruba",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Aruba.png"
+    },
+    {
+      "name": "Rectangular_Australia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Australia.png"
+    },
+    {
+      "name": "Rectangular_Austria",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Austria.png"
+    },
+    {
+      "name": "Rectangular_Azerbaijan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Azerbaijan.png"
+    },
+    {
+      "name": "Rectangular_Azores_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Azores_Islands.png"
+    },
+    {
+      "name": "Rectangular_Bahamas",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Bahamas.png"
+    },
+    {
+      "name": "Rectangular_Bahrain",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Bahrain.png"
+    },
+    {
+      "name": "Rectangular_Balearic_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Balearic_Islands.png"
+    },
+    {
+      "name": "Rectangular_Bangladesh",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Bangladesh.png"
+    },
+    {
+      "name": "Rectangular_Barbados",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Barbados.png"
+    },
+    {
+      "name": "Rectangular_Basque_Country",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Basque_Country.png"
+    },
+    {
+      "name": "Rectangular_Belarus",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Belarus.png"
+    },
+    {
+      "name": "Rectangular_Belgium",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Belgium.png"
+    },
+    {
+      "name": "Rectangular_Belize",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Belize.png"
+    },
+    {
+      "name": "Rectangular_Benin",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Benin.png"
+    },
+    {
+      "name": "Rectangular_Bermuda",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Bermuda.png"
+    },
+    {
+      "name": "Rectangular_Bhutan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Bhutan.png"
+    },
+    {
+      "name": "Rectangular_Bolivia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Bolivia.png"
+    },
+    {
+      "name": "Rectangular_Bonaire",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Bonaire.png"
+    },
+    {
+      "name": "Rectangular_Bosnia_And_Herzegovina",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Bosnia_And_Herzegovina.png"
+    },
+    {
+      "name": "Rectangular_Botswana",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Botswana.png"
+    },
+    {
+      "name": "Rectangular_Brazil",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Brazil.png"
+    },
+    {
+      "name": "Rectangular_British_Columbia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/British_Columbia.png"
+    },
+    {
+      "name": "Rectangular_British_Indian_Ocean_Territory",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/British_Indian_Ocean_Territory.png"
+    },
+    {
+      "name": "Rectangular_British_Virgin_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/British_Virgin_Islands.png"
+    },
+    {
+      "name": "Rectangular_Brunei",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Brunei.png"
+    },
+    {
+      "name": "Rectangular_Bulgaria",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Bulgaria.png"
+    },
+    {
+      "name": "Rectangular_Burkina_Faso",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Burkina_Faso.png"
+    },
+    {
+      "name": "Rectangular_Burundi",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Burundi.png"
+    },
+    {
+      "name": "Rectangular_Cambodia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Cambodia.png"
+    },
+    {
+      "name": "Rectangular_Cameroon",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Cameroon.png"
+    },
+    {
+      "name": "Rectangular_Canada",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Canada.png"
+    },
+    {
+      "name": "Rectangular_Canary_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Canary_Islands.png"
+    },
+    {
+      "name": "Rectangular_Cape_Verde",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Cape_Verde.png"
+    },
+    {
+      "name": "Rectangular_Cayman_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Cayman_Islands.png"
+    },
+    {
+      "name": "Rectangular_Central_African_Republic",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Central_African_Republic.png"
+    },
+    {
+      "name": "Rectangular_Ceuta",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Ceuta.png"
+    },
+    {
+      "name": "Rectangular_Chad",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Chad.png"
+    },
+    {
+      "name": "Rectangular_Chile",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Chile.png"
+    },
+    {
+      "name": "Rectangular_China",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/China.png"
+    },
+    {
+      "name": "Rectangular_Christmas_Island",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Christmas_Island.png"
+    },
+    {
+      "name": "Rectangular_Cocos_Island",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Cocos_Island.png"
+    },
+    {
+      "name": "Rectangular_Colombia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Colombia.png"
+    },
+    {
+      "name": "Rectangular_Comoros",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Comoros.png"
+    },
+    {
+      "name": "Rectangular_Cook_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Cook_Islands.png"
+    },
+    {
+      "name": "Rectangular_Corsica",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Corsica.png"
+    },
+    {
+      "name": "Rectangular_Costa_Rica",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Costa_Rica.png"
+    },
+    {
+      "name": "Rectangular_Croatia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Croatia.png"
+    },
+    {
+      "name": "Rectangular_Cuba",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Cuba.png"
+    },
+    {
+      "name": "Rectangular_Curacao",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Curacao.png"
+    },
+    {
+      "name": "Rectangular_Cyprus",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Cyprus.png"
+    },
+    {
+      "name": "Rectangular_Czech_Republic",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Czech_Republic.png"
+    },
+    {
+      "name": "Rectangular_Democratic_Republic_Of_Congo",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Democratic_Republic_Of_Congo.png"
+    },
+    {
+      "name": "Rectangular_Denmark",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Denmark.png"
+    },
+    {
+      "name": "Rectangular_Djibouti",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Djibouti.png"
+    },
+    {
+      "name": "Rectangular_Dominica",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Dominica.png"
+    },
+    {
+      "name": "Rectangular_Dominican_Republic",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Dominican_Republic.png"
+    },
+    {
+      "name": "Rectangular_East_Timor",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/East_Timor.png"
+    },
+    {
+      "name": "Rectangular_Ecuador",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Ecuador.png"
+    },
+    {
+      "name": "Rectangular_Egypt",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Egypt.png"
+    },
+    {
+      "name": "Rectangular_El_Salvador",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/El_Salvador.png"
+    },
+    {
+      "name": "Rectangular_England",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/England.png"
+    },
+    {
+      "name": "Rectangular_Equatorial_Guinea",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Equatorial_Guinea.png"
+    },
+    {
+      "name": "Rectangular_Eritrea",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Eritrea.png"
+    },
+    {
+      "name": "Rectangular_Estonia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Estonia.png"
+    },
+    {
+      "name": "Rectangular_Ethiopia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Ethiopia.png"
+    },
+    {
+      "name": "Rectangular_European_Union",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/European_Union.png"
+    },
+    {
+      "name": "Rectangular_Falkland_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Falkland_Islands.png"
+    },
+    {
+      "name": "Rectangular_Faroe_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Faroe_Islands.png"
+    },
+    {
+      "name": "Rectangular_Fiji",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Fiji.png"
+    },
+    {
+      "name": "Rectangular_Finland",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Finland.png"
+    },
+    {
+      "name": "Rectangular_France",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/France.png"
+    },
+    {
+      "name": "Rectangular_French_Polynesia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/French_Polynesia.png"
+    },
+    {
+      "name": "Rectangular_Gabon",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Gabon.png"
+    },
+    {
+      "name": "Rectangular_Galapagos_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Galapagos_Islands.png"
+    },
+    {
+      "name": "Rectangular_Gambia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Gambia.png"
+    },
+    {
+      "name": "Rectangular_Georgia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Georgia.png"
+    },
+    {
+      "name": "Rectangular_Germany",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Germany.png"
+    },
+    {
+      "name": "Rectangular_Ghana",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Ghana.png"
+    },
+    {
+      "name": "Rectangular_Gibraltar",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Gibraltar.png"
+    },
+    {
+      "name": "Rectangular_Greece",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Greece.png"
+    },
+    {
+      "name": "Rectangular_Greenland",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Greenland.png"
+    },
+    {
+      "name": "Rectangular_Grenada",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Grenada.png"
+    },
+    {
+      "name": "Rectangular_Guam",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Guam.png"
+    },
+    {
+      "name": "Rectangular_Guatemala",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Guatemala.png"
+    },
+    {
+      "name": "Rectangular_Guernsey",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Guernsey.png"
+    },
+    {
+      "name": "Rectangular_Guinea",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Guinea.png"
+    },
+    {
+      "name": "Rectangular_Guinea_Bissau",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Guinea_Bissau.png"
+    },
+    {
+      "name": "Rectangular_Guyana",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Guyana.png"
+    },
+    {
+      "name": "Rectangular_Haiti",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Haiti.png"
+    },
+    {
+      "name": "Rectangular_Hawaii",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Hawaii.png"
+    },
+    {
+      "name": "Rectangular_Honduras",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Honduras.png"
+    },
+    {
+      "name": "Rectangular_Hong_Kong",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Hong_Kong.png"
+    },
+    {
+      "name": "Rectangular_Hungary",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Hungary.png"
+    },
+    {
+      "name": "Rectangular_Iceland",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Iceland.png"
+    },
+    {
+      "name": "Rectangular_India",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/India.png"
+    },
+    {
+      "name": "Rectangular_Indonesia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Indonesia.png"
+    },
+    {
+      "name": "Rectangular_Iran",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Iran.png"
+    },
+    {
+      "name": "Rectangular_Iraq",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Iraq.png"
+    },
+    {
+      "name": "Rectangular_Ireland",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Ireland.png"
+    },
+    {
+      "name": "Rectangular_Isle_Of_Man",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Isle_Of_Man.png"
+    },
+    {
+      "name": "Rectangular_Israel",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Israel.png"
+    },
+    {
+      "name": "Rectangular_Italy",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Italy.png"
+    },
+    {
+      "name": "Rectangular_Ivory_Coast",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Ivory_Coast.png"
+    },
+    {
+      "name": "Rectangular_Jamaica",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Jamaica.png"
+    },
+    {
+      "name": "Rectangular_Japan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Japan.png"
+    },
+    {
+      "name": "Rectangular_Jersey",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Jersey.png"
+    },
+    {
+      "name": "Rectangular_Jordan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Jordan.png"
+    },
+    {
+      "name": "Rectangular_Kazakhstan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Kazakhstan.png"
+    },
+    {
+      "name": "Rectangular_Kenya",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Kenya.png"
+    },
+    {
+      "name": "Rectangular_Kiribati",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Kiribati.png"
+    },
+    {
+      "name": "Rectangular_Kosovo",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Kosovo.png"
+    },
+    {
+      "name": "Rectangular_Kwait",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Kwait.png"
+    },
+    {
+      "name": "Rectangular_Kyrgyzstan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Kyrgyzstan.png"
+    },
+    {
+      "name": "Rectangular_Laos",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Laos.png"
+    },
+    {
+      "name": "Rectangular_Latvia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Latvia.png"
+    },
+    {
+      "name": "Rectangular_Lebanon",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Lebanon.png"
+    },
+    {
+      "name": "Rectangular_Lesotho",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Lesotho.png"
+    },
+    {
+      "name": "Rectangular_Liberia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Liberia.png"
+    },
+    {
+      "name": "Rectangular_Libya",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Libya.png"
+    },
+    {
+      "name": "Rectangular_Liechtenstein",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Liechtenstein.png"
+    },
+    {
+      "name": "Rectangular_Lithuania",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Lithuania.png"
+    },
+    {
+      "name": "Rectangular_Luxembourg",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Luxembourg.png"
+    },
+    {
+      "name": "Rectangular_Macao",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Macao.png"
+    },
+    {
+      "name": "Rectangular_Madagascar",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Madagascar.png"
+    },
+    {
+      "name": "Rectangular_Madeira",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Madeira.png"
+    },
+    {
+      "name": "Rectangular_Malasya",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Malasya.png"
+    },
+    {
+      "name": "Rectangular_Malawi",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Malawi.png"
+    },
+    {
+      "name": "Rectangular_Maldives",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Maldives.png"
+    },
+    {
+      "name": "Rectangular_Mali",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Mali.png"
+    },
+    {
+      "name": "Rectangular_Malta",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Malta.png"
+    },
+    {
+      "name": "Rectangular_Marshall_Island",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Marshall_Island.png"
+    },
+    {
+      "name": "Rectangular_Martinique",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Martinique.png"
+    },
+    {
+      "name": "Rectangular_Mauritania",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Mauritania.png"
+    },
+    {
+      "name": "Rectangular_Mauritius",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Mauritius.png"
+    },
+    {
+      "name": "Rectangular_Melilla",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Melilla.png"
+    },
+    {
+      "name": "Rectangular_Mexico",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Mexico.png"
+    },
+    {
+      "name": "Rectangular_Micronesia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Micronesia.png"
+    },
+    {
+      "name": "Rectangular_Moldova",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Moldova.png"
+    },
+    {
+      "name": "Rectangular_Monaco",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Monaco.png"
+    },
+    {
+      "name": "Rectangular_Mongolia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Mongolia.png"
+    },
+    {
+      "name": "Rectangular_Montenegro",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Montenegro.png"
+    },
+    {
+      "name": "Rectangular_Montserrat",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Montserrat.png"
+    },
+    {
+      "name": "Rectangular_Morocco",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Morocco.png"
+    },
+    {
+      "name": "Rectangular_Mozambique",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Mozambique.png"
+    },
+    {
+      "name": "Rectangular_Myanmar",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Myanmar.png"
+    },
+    {
+      "name": "Rectangular_Nagorno_Karabakh_Republic",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Nagorno_Karabakh_Republic.png"
+    },
+    {
+      "name": "Rectangular_Namibia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Namibia.png"
+    },
+    {
+      "name": "Rectangular_Nauru",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Nauru.png"
+    },
+    {
+      "name": "Rectangular_Nepal",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Nepal.png"
+    },
+    {
+      "name": "Rectangular_Netherlands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Netherlands.png"
+    },
+    {
+      "name": "Rectangular_New_Zealand",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/New_Zealand.png"
+    },
+    {
+      "name": "Rectangular_Nicaragua",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Nicaragua.png"
+    },
+    {
+      "name": "Rectangular_Niger",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Niger.png"
+    },
+    {
+      "name": "Rectangular_Nigeria",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Nigeria.png"
+    },
+    {
+      "name": "Rectangular_Niue",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Niue.png"
+    },
+    {
+      "name": "Rectangular_Norfolk_Island",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Norfolk_Island.png"
+    },
+    {
+      "name": "Rectangular_North_Korea",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/North_Korea.png"
+    },
+    {
+      "name": "Rectangular_Northern_Cyprus",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Northern_Cyprus.png"
+    },
+    {
+      "name": "Rectangular_Northern_Marianas_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Northern_Marianas_Islands.png"
+    },
+    {
+      "name": "Rectangular_Norway",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Norway.png"
+    },
+    {
+      "name": "Rectangular_Oman",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Oman.png"
+    },
+    {
+      "name": "Rectangular_Ossetia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Ossetia.png"
+    },
+    {
+      "name": "Rectangular_Otan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Otan.png"
+    },
+    {
+      "name": "Rectangular_Pakistan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Pakistan.png"
+    },
+    {
+      "name": "Rectangular_Palau",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Palau.png"
+    },
+    {
+      "name": "Rectangular_Palestine",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Palestine.png"
+    },
+    {
+      "name": "Rectangular_Panama",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Panama.png"
+    },
+    {
+      "name": "Rectangular_Papua_New_Guinea",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Papua_New_Guinea.png"
+    },
+    {
+      "name": "Rectangular_Paraguay",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Paraguay.png"
+    },
+    {
+      "name": "Rectangular_Peru",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Peru.png"
+    },
+    {
+      "name": "Rectangular_Philippines",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Philippines.png"
+    },
+    {
+      "name": "Rectangular_Pitcairn_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Pitcairn_Islands.png"
+    },
+    {
+      "name": "Rectangular_Portugal",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Portugal.png"
+    },
+    {
+      "name": "Rectangular_Puerto_Rico",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Puerto_Rico.png"
+    },
+    {
+      "name": "Rectangular_Qatar",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Qatar.png"
+    },
+    {
+      "name": "Rectangular_Rapa_Nui",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Rapa_Nui.png"
+    },
+    {
+      "name": "Rectangular_Republic_Of_Macedonia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Republic_Of_Macedonia.png"
+    },
+    {
+      "name": "Rectangular_Republic_Of_Poland",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Republic_Of_Poland.png"
+    },
+    {
+      "name": "Rectangular_Republic_Of_The_Congo",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Republic_Of_The_Congo.png"
+    },
+    {
+      "name": "Rectangular_Romania",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Romania.png"
+    },
+    {
+      "name": "Rectangular_Russia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Russia.png"
+    },
+    {
+      "name": "Rectangular_Rwanda",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Rwanda.png"
+    },
+    {
+      "name": "Rectangular_Saba_Island",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Saba_Island.png"
+    },
+    {
+      "name": "Rectangular_Sahrawi_Arab_Democratic_Republic",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Sahrawi_Arab_Democratic_Republic.png"
+    },
+    {
+      "name": "Rectangular_Saint_Kitts_And_Nevis",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Saint_Kitts_And_Nevis.png"
+    },
+    {
+      "name": "Rectangular_Samoa",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Samoa.png"
+    },
+    {
+      "name": "Rectangular_San_Marino",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/San_Marino.png"
+    },
+    {
+      "name": "Rectangular_Sao_Tome_And_Prince",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Sao_Tome_And_Prince.png"
+    },
+    {
+      "name": "Rectangular_Sardinia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Sardinia.png"
+    },
+    {
+      "name": "Rectangular_Saudi_Arabia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Saudi_Arabia.png"
+    },
+    {
+      "name": "Rectangular_Scotland",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Scotland.png"
+    },
+    {
+      "name": "Rectangular_Senegal",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Senegal.png"
+    },
+    {
+      "name": "Rectangular_Serbia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Serbia.png"
+    },
+    {
+      "name": "Rectangular_Seychelles",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Seychelles.png"
+    },
+    {
+      "name": "Rectangular_Sicily",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Sicily.png"
+    },
+    {
+      "name": "Rectangular_Sierra_Leone",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Sierra_Leone.png"
+    },
+    {
+      "name": "Rectangular_Singapore",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Singapore.png"
+    },
+    {
+      "name": "Rectangular_Sint_Eustatius",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Sint_Eustatius.png"
+    },
+    {
+      "name": "Rectangular_Sint_Maarten",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Sint_Maarten.png"
+    },
+    {
+      "name": "Rectangular_Slovakia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Slovakia.png"
+    },
+    {
+      "name": "Rectangular_Slovenia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Slovenia.png"
+    },
+    {
+      "name": "Rectangular_Solomon_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Solomon_Islands.png"
+    },
+    {
+      "name": "Rectangular_Somalia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Somalia.png"
+    },
+    {
+      "name": "Rectangular_Somaliland",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Somaliland.png"
+    },
+    {
+      "name": "Rectangular_South_Africa",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/South_Africa.png"
+    },
+    {
+      "name": "Rectangular_South_Korea",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/South_Korea.png"
+    },
+    {
+      "name": "Rectangular_South_Sudan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/South_Sudan.png"
+    },
+    {
+      "name": "Rectangular_Spain",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Spain.png"
+    },
+    {
+      "name": "Rectangular_Sri_Lanka",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Sri_Lanka.png"
+    },
+    {
+      "name": "Rectangular_St_Barts",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/St_Barts.png"
+    },
+    {
+      "name": "Rectangular_St_Lucia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/St_Lucia.png"
+    },
+    {
+      "name": "Rectangular_St_Vincent_And_The_Grenadines",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/St_Vincent_And_The_Grenadines.png"
+    },
+    {
+      "name": "Rectangular_Sudan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Sudan.png"
+    },
+    {
+      "name": "Rectangular_Suriname",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Suriname.png"
+    },
+    {
+      "name": "Rectangular_Swaziland",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Swaziland.png"
+    },
+    {
+      "name": "Rectangular_Sweden",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Sweden.png"
+    },
+    {
+      "name": "Rectangular_Switzerland",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Switzerland.png"
+    },
+    {
+      "name": "Rectangular_Syria",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Syria.png"
+    },
+    {
+      "name": "Rectangular_Taiwan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Taiwan.png"
+    },
+    {
+      "name": "Rectangular_Tajikistan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Tajikistan.png"
+    },
+    {
+      "name": "Rectangular_Tanzania",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Tanzania.png"
+    },
+    {
+      "name": "Rectangular_Thailand",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Thailand.png"
+    },
+    {
+      "name": "Rectangular_Tibet",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Tibet.png"
+    },
+    {
+      "name": "Rectangular_Togo",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Togo.png"
+    },
+    {
+      "name": "Rectangular_Tokelau",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Tokelau.png"
+    },
+    {
+      "name": "Rectangular_Tonga",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Tonga.png"
+    },
+    {
+      "name": "Rectangular_Transnistria",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Transnistria.png"
+    },
+    {
+      "name": "Rectangular_Trinidad_And_Tobago",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Trinidad_And_Tobago.png"
+    },
+    {
+      "name": "Rectangular_Tunisia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Tunisia.png"
+    },
+    {
+      "name": "Rectangular_Turkey",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Turkey.png"
+    },
+    {
+      "name": "Rectangular_Turkmenistan",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Turkmenistan.png"
+    },
+    {
+      "name": "Rectangular_Turks_And_Caicos",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Turks_And_Caicos.png"
+    },
+    {
+      "name": "Rectangular_Tuvalu",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Tuvalu.png"
+    },
+    {
+      "name": "Rectangular_Tuvalu_1",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Tuvalu_1.png"
+    },
+    {
+      "name": "Rectangular_Uganda",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Uganda.png"
+    },
+    {
+      "name": "Rectangular_Ukraine",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Ukraine.png"
+    },
+    {
+      "name": "Rectangular_United_Arab_Emirates",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/United_Arab_Emirates.png"
+    },
+    {
+      "name": "Rectangular_United_Kingdom",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/United_Kingdom.png"
+    },
+    {
+      "name": "Rectangular_United_Nations",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/United_Nations.png"
+    },
+    {
+      "name": "Rectangular_United_States",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/United_States.png"
+    },
+    {
+      "name": "Rectangular_Uruguay",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Uruguay.png"
+    },
+    {
+      "name": "Rectangular_Uzbekistn",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Uzbekistn.png"
+    },
+    {
+      "name": "Rectangular_Vanuatu",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Vanuatu.png"
+    },
+    {
+      "name": "Rectangular_Vatican_City",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Vatican_City.png"
+    },
+    {
+      "name": "Rectangular_Venezuela",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Venezuela.png"
+    },
+    {
+      "name": "Rectangular_Vietnam",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Vietnam.png"
+    },
+    {
+      "name": "Rectangular_Virgin_Islands",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Virgin_Islands.png"
+    },
+    {
+      "name": "Rectangular_Wales",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Wales.png"
+    },
+    {
+      "name": "Rectangular_Yemen",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Yemen.png"
+    },
+    {
+      "name": "Rectangular_Zambia",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Zambia.png"
+    },
+    {
+      "name": "Rectangular_Zimbabwe",
+      "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Zimbabwe.png"
+    }
+  ]
+}
