@@ -1,0 +1,2134 @@
+{
+  "name": "Hand Painted Icon (page set)",
+  "description": "Design by Semporia",
+  "icons": [
+    {
+      "name": "Accommodation_Airplane",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Airplane.png"
+    },
+    {
+      "name": "Accommodation_Availability",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Availability.png"
+    },
+    {
+      "name": "Accommodation_Barbershop_Pole",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Barbershop_Pole.png"
+    },
+    {
+      "name": "Accommodation_Bathrobe",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Bathrobe.png"
+    },
+    {
+      "name": "Accommodation_Bathtub",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Bathtub.png"
+    },
+    {
+      "name": "Accommodation_Bell_Boy",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Bell_Boy.png"
+    },
+    {
+      "name": "Accommodation_Breakfast",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Breakfast.png"
+    },
+    {
+      "name": "Accommodation_Car_Parking",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Car_Parking.png"
+    },
+    {
+      "name": "Accommodation_Cctv_Camera",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Cctv_Camera.png"
+    },
+    {
+      "name": "Accommodation_Champagne.orig",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Champagne.orig.png"
+    },
+    {
+      "name": "Accommodation_Champagne",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Champagne.png"
+    },
+    {
+      "name": "Accommodation_Charging",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Charging.png"
+    },
+    {
+      "name": "Accommodation_Clothes_Hanger",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Clothes_Hanger.png"
+    },
+    {
+      "name": "Accommodation_Coffee_Pot",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Coffee_Pot.png"
+    },
+    {
+      "name": "Accommodation_Credit_Card",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Credit_Card.png"
+    },
+    {
+      "name": "Accommodation_Double_Bed",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Double_Bed.png"
+    },
+    {
+      "name": "Accommodation_Do_Not_Disturb",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Do_Not_Disturb.png"
+    },
+    {
+      "name": "Accommodation_Dumbbell",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Dumbbell.png"
+    },
+    {
+      "name": "Accommodation_Fire_Extinguisher",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Fire_Extinguisher.png"
+    },
+    {
+      "name": "Accommodation_Food_Tray",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Food_Tray.png"
+    },
+    {
+      "name": "Accommodation_Free_Wifi",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Free_Wifi.png"
+    },
+    {
+      "name": "Accommodation_Hair_Dryer",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Hair_Dryer.png"
+    },
+    {
+      "name": "Accommodation_Hotel",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Hotel.png"
+    },
+    {
+      "name": "Accommodation_Hotel_Bell",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Hotel_Bell.png"
+    },
+    {
+      "name": "Accommodation_Hotel_Sign",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Hotel_Sign.png"
+    },
+    {
+      "name": "Accommodation_Luggage",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Luggage.png"
+    },
+    {
+      "name": "Accommodation_Luggage_Cart",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Luggage_Cart.png"
+    },
+    {
+      "name": "Accommodation_Map",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Map.png"
+    },
+    {
+      "name": "Accommodation_Money_Exchange",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Money_Exchange.png"
+    },
+    {
+      "name": "Accommodation_No_Smoking",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/No_Smoking.png"
+    },
+    {
+      "name": "Accommodation_Occupied",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Occupied.png"
+    },
+    {
+      "name": "Accommodation_Online_Booking.orig",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Online_Booking.orig.png"
+    },
+    {
+      "name": "Accommodation_Online_Booking",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Online_Booking.png"
+    },
+    {
+      "name": "Accommodation_Passport",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Passport.png"
+    },
+    {
+      "name": "Accommodation_Receptionist",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Receptionist.png"
+    },
+    {
+      "name": "Accommodation_Restaurant",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Restaurant.png"
+    },
+    {
+      "name": "Accommodation_Review",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Review.png"
+    },
+    {
+      "name": "Accommodation_Room_Key.orig",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Room_Key.orig.png"
+    },
+    {
+      "name": "Accommodation_Room_Key",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Room_Key.png"
+    },
+    {
+      "name": "Accommodation_Shower",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Shower.png"
+    },
+    {
+      "name": "Accommodation_Slippers",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Slippers.png"
+    },
+    {
+      "name": "Accommodation_Sofa",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Sofa.png"
+    },
+    {
+      "name": "Accommodation_Spa",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Spa.png"
+    },
+    {
+      "name": "Accommodation_Taxi",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Taxi.png"
+    },
+    {
+      "name": "Accommodation_Tea_Mug",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Tea_Mug.png"
+    },
+    {
+      "name": "Accommodation_Toilet",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Toilet.png"
+    },
+    {
+      "name": "Accommodation_Toothbrush",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Toothbrush.png"
+    },
+    {
+      "name": "Accommodation_Towel",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Towel.png"
+    },
+    {
+      "name": "Accommodation_Tv_Screen",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Tv_Screen.png"
+    },
+    {
+      "name": "Accommodation_Washing_Machine",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Accommodation/Washing_Machine.png"
+    },
+    {
+      "name": "Fitness_Alarm",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Alarm.png"
+    },
+    {
+      "name": "Fitness_Bag",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Bag.png"
+    },
+    {
+      "name": "Fitness_Bandage",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Bandage.png"
+    },
+    {
+      "name": "Fitness_Bench_Press",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Bench_Press.png"
+    },
+    {
+      "name": "Fitness_Book",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Book.png"
+    },
+    {
+      "name": "Fitness_Bra",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Bra.png"
+    },
+    {
+      "name": "Fitness_Calendar",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Calendar.png"
+    },
+    {
+      "name": "Fitness_Chat",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Chat.png"
+    },
+    {
+      "name": "Fitness_Dumbbell.orig",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Dumbbell.orig.png"
+    },
+    {
+      "name": "Fitness_Dumbbell",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Dumbbell.png"
+    },
+    {
+      "name": "Fitness_Expander.orig",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Expander.orig.png"
+    },
+    {
+      "name": "Fitness_Expander",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Expander.png"
+    },
+    {
+      "name": "Fitness_Fitness_Ball",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Fitness_Ball.png"
+    },
+    {
+      "name": "Fitness_Gloves",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Gloves.png"
+    },
+    {
+      "name": "Fitness_Gym",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Gym.png"
+    },
+    {
+      "name": "Fitness_Gymnastic_Rings",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Gymnastic_Rings.png"
+    },
+    {
+      "name": "Fitness_Healthy",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Healthy.png"
+    },
+    {
+      "name": "Fitness_Invoice",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Invoice.png"
+    },
+    {
+      "name": "Fitness_Location",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Location.png"
+    },
+    {
+      "name": "Fitness_Locker",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Locker.png"
+    },
+    {
+      "name": "Fitness_Mannequin",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Mannequin.png"
+    },
+    {
+      "name": "Fitness_Mat",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Mat.png"
+    },
+    {
+      "name": "Fitness_Measure",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Measure.png"
+    },
+    {
+      "name": "Fitness_Monitor",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Monitor.png"
+    },
+    {
+      "name": "Fitness_Music_Player",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Music_Player.png"
+    },
+    {
+      "name": "Fitness_Note",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Note.png"
+    },
+    {
+      "name": "Fitness_Notepad",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Notepad.png"
+    },
+    {
+      "name": "Fitness_Protein",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Protein.png"
+    },
+    {
+      "name": "Fitness_Rope",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Rope.png"
+    },
+    {
+      "name": "Fitness_Scales",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Scales.png"
+    },
+    {
+      "name": "Fitness_Short",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Short.png"
+    },
+    {
+      "name": "Fitness_Shower",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Shower.png"
+    },
+    {
+      "name": "Fitness_Signboard",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Signboard.png"
+    },
+    {
+      "name": "Fitness_Slim",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Slim.png"
+    },
+    {
+      "name": "Fitness_Smartwatch",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Smartwatch.png"
+    },
+    {
+      "name": "Fitness_Sneaker",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Sneaker.png"
+    },
+    {
+      "name": "Fitness_Speed_Bag",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Speed_Bag.png"
+    },
+    {
+      "name": "Fitness_Sportsman",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Sportsman.png"
+    },
+    {
+      "name": "Fitness_Sportswoman",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Sportswoman.png"
+    },
+    {
+      "name": "Fitness_Stopwatch",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Stopwatch.png"
+    },
+    {
+      "name": "Fitness_Syringe",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Syringe.png"
+    },
+    {
+      "name": "Fitness_Tank_Top",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Tank_Top.png"
+    },
+    {
+      "name": "Fitness_Towels",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Towels.png"
+    },
+    {
+      "name": "Fitness_Treadmill",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Treadmill.png"
+    },
+    {
+      "name": "Fitness_Trellis",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Trellis.png"
+    },
+    {
+      "name": "Fitness_Water",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Water.png"
+    },
+    {
+      "name": "Fitness_Water_Bottle",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Water_Bottle.png"
+    },
+    {
+      "name": "Fitness_Weight",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Weight.png"
+    },
+    {
+      "name": "Fitness_Work_Out",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Fitness/Work_Out.png"
+    },
+    {
+      "name": "Food-Delivery_24_Hours",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/24_Hours.png"
+    },
+    {
+      "name": "Food-Delivery_Burger",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Burger.png"
+    },
+    {
+      "name": "Food-Delivery_Cashless_Payment",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Cashless_Payment.png"
+    },
+    {
+      "name": "Food-Delivery_Checkout.orig",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Checkout.orig.png"
+    },
+    {
+      "name": "Food-Delivery_Checkout",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Checkout.png"
+    },
+    {
+      "name": "Food-Delivery_Chicken_Bucket",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Chicken_Bucket.png"
+    },
+    {
+      "name": "Food-Delivery_Coffee_Cups",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Coffee_Cups.png"
+    },
+    {
+      "name": "Food-Delivery_Coffee_Shop",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Coffee_Shop.png"
+    },
+    {
+      "name": "Food-Delivery_Courier",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Courier.png"
+    },
+    {
+      "name": "Food-Delivery_Customer_Service",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Customer_Service.png"
+    },
+    {
+      "name": "Food-Delivery_Deliver",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Deliver.png"
+    },
+    {
+      "name": "Food-Delivery_Delivery",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Delivery.png"
+    },
+    {
+      "name": "Food-Delivery_Delivery_Bike",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Delivery_Bike.png"
+    },
+    {
+      "name": "Food-Delivery_Delivery_Courier",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Delivery_Courier.png"
+    },
+    {
+      "name": "Food-Delivery_Delivery_Man",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Delivery_Man.png"
+    },
+    {
+      "name": "Food-Delivery_Delivery_Truck.orig",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Delivery_Truck.orig.png"
+    },
+    {
+      "name": "Food-Delivery_Delivery_Truck",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Delivery_Truck.png"
+    },
+    {
+      "name": "Food-Delivery_Discount_Voucher",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Discount_Voucher.png"
+    },
+    {
+      "name": "Food-Delivery_Door_Delivery",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Door_Delivery.png"
+    },
+    {
+      "name": "Food-Delivery_Fast_Food.orig",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Fast_Food.orig.png"
+    },
+    {
+      "name": "Food-Delivery_Fast_Food",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Fast_Food.png"
+    },
+    {
+      "name": "Food-Delivery_Food_Delivery.orig 2",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Delivery.orig%202.png"
+    },
+    {
+      "name": "Food-Delivery_Food_Delivery.orig 3",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Delivery.orig%203.png"
+    },
+    {
+      "name": "Food-Delivery_Food_Delivery.orig 4",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Delivery.orig%204.png"
+    },
+    {
+      "name": "Food-Delivery_Food_Delivery.orig 5",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Delivery.orig%205.png"
+    },
+    {
+      "name": "Food-Delivery_Food_Delivery.orig 6",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Delivery.orig%206.png"
+    },
+    {
+      "name": "Food-Delivery_Food_Delivery.orig 7",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Delivery.orig%207.png"
+    },
+    {
+      "name": "Food-Delivery_Food_Delivery.orig 8",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Delivery.orig%208.png"
+    },
+    {
+      "name": "Food-Delivery_Food_Delivery.orig",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Delivery.orig.png"
+    },
+    {
+      "name": "Food-Delivery_Food_Delivery",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Delivery.png"
+    },
+    {
+      "name": "Food-Delivery_Food_Pack",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Pack.png"
+    },
+    {
+      "name": "Food-Delivery_Food_Tray",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Food_Tray.png"
+    },
+    {
+      "name": "Food-Delivery_French_Fries",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/French_Fries.png"
+    },
+    {
+      "name": "Food-Delivery_Online_Order",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Online_Order.png"
+    },
+    {
+      "name": "Food-Delivery_Online_Store",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Online_Store.png"
+    },
+    {
+      "name": "Food-Delivery_Order_Food.orig 2",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Order_Food.orig%202.png"
+    },
+    {
+      "name": "Food-Delivery_Order_Food.orig 3",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Order_Food.orig%203.png"
+    },
+    {
+      "name": "Food-Delivery_Order_Food.orig 4",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Order_Food.orig%204.png"
+    },
+    {
+      "name": "Food-Delivery_Order_Food.orig",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Order_Food.orig.png"
+    },
+    {
+      "name": "Food-Delivery_Order_Food",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Order_Food.png"
+    },
+    {
+      "name": "Food-Delivery_Pizza.orig",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Pizza.orig.png"
+    },
+    {
+      "name": "Food-Delivery_Pizza",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Pizza.png"
+    },
+    {
+      "name": "Food-Delivery_Rating",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Rating.png"
+    },
+    {
+      "name": "Food-Delivery_Restaurant",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Restaurant.png"
+    },
+    {
+      "name": "Food-Delivery_Rice",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Rice.png"
+    },
+    {
+      "name": "Food-Delivery_Shopping_Cart.orig",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Shopping_Cart.orig.png"
+    },
+    {
+      "name": "Food-Delivery_Shopping_Cart",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Shopping_Cart.png"
+    },
+    {
+      "name": "Food-Delivery_Smartphone",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Smartphone.png"
+    },
+    {
+      "name": "Food-Delivery_Soft_Drink",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Soft_Drink.png"
+    },
+    {
+      "name": "Food-Delivery_Tracking",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Food-Delivery/Tracking.png"
+    },
+    {
+      "name": "Google_Suite_Account",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Account.png"
+    },
+    {
+      "name": "Google_Suite_Admin",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Admin.png"
+    },
+    {
+      "name": "Google_Suite_Adwords",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Adwords.png"
+    },
+    {
+      "name": "Google_Suite_Browser",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Browser.png"
+    },
+    {
+      "name": "Google_Suite_Business",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Business.png"
+    },
+    {
+      "name": "Google_Suite_Calendar",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Calendar.png"
+    },
+    {
+      "name": "Google_Suite_Docs",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Docs.png"
+    },
+    {
+      "name": "Google_Suite_Drive",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Drive.png"
+    },
+    {
+      "name": "Google_Suite_Forms",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Forms.png"
+    },
+    {
+      "name": "Google_Suite_Gmail",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Gmail.png"
+    },
+    {
+      "name": "Google_Suite_Google",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Google.png"
+    },
+    {
+      "name": "Google_Suite_Google_Maps",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Google_Maps.png"
+    },
+    {
+      "name": "Google_Suite_Google_Plus",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Google_Plus.png"
+    },
+    {
+      "name": "Google_Suite_Hangouts",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Hangouts.png"
+    },
+    {
+      "name": "Google_Suite_News",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/News.png"
+    },
+    {
+      "name": "Google_Suite_Photos",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Photos.png"
+    },
+    {
+      "name": "Google_Suite_PlayStore",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/PlayStore.png"
+    },
+    {
+      "name": "Google_Suite_Sheets",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Sheets.png"
+    },
+    {
+      "name": "Google_Suite_Slides",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Slides.png"
+    },
+    {
+      "name": "Google_Suite_Translate",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Translate.png"
+    },
+    {
+      "name": "Google_Suite_Vault",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Vault.png"
+    },
+    {
+      "name": "Google_Suite_Voice",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/Voice.png"
+    },
+    {
+      "name": "Google_Suite_YouTube",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Google_Suite/YouTube.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Abkhazia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Abkhazia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Afghanistan",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Afghanistan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Aland_Islands",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Aland_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Albania",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Albania.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Algeria",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Algeria.png"
+    },
+    {
+      "name": "Rounded_Rectangle_American_Samoa",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/American_Samoa.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Andorra",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Andorra.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Angola",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Angola.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Anguilla",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Anguilla.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Antigua_And_Barbuda",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Antigua_And_Barbuda.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Argentina",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Argentina.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Armenia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Armenia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Aruba",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Aruba.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Australia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Australia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Austria",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Austria.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Azerbaijan",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Azerbaijan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Azores_Islands",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Azores_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Bahamas",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Bahamas.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Bahrain",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Bahrain.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Balearic_Islands",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Balearic_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Bangladesh",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Bangladesh.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Barbados",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Barbados.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Basque_Country",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Basque_Country.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Belarus",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Belarus.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Belgium",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Belgium.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Belize",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Belize.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Benin",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Benin.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Bermuda",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Bermuda.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Bhutan",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Bhutan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Bolivia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Bolivia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Bonaire",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Bonaire.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Bosnia_And_Herzegovina",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Bosnia_And_Herzegovina.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Botswana",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Botswana.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Brazil",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Brazil.png"
+    },
+    {
+      "name": "Rounded_Rectangle_British_Columbia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/British_Columbia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_British_Indian_Ocean_Territory",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/British_Indian_Ocean_Territory.png"
+    },
+    {
+      "name": "Rounded_Rectangle_British_Virgin_Islands",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/British_Virgin_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Brunei",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Brunei.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Bulgaria",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Bulgaria.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Burkina_Faso",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Burkina_Faso.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Burundi",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Burundi.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Cambodia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Cambodia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Cameroon",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Cameroon.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Canada",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Canada.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Canary_Islands",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Canary_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Cape_Verde",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Cape_Verde.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Cayman_Islands",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Cayman_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Central_African_Republic",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Central_African_Republic.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Ceuta",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Ceuta.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Chad",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Chad.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Chile",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Chile.png"
+    },
+    {
+      "name": "Rounded_Rectangle_China",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/China.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Christmas_Island",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Christmas_Island.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Cocos_Island",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Cocos_Island.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Colombia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Colombia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Comoros",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Comoros.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Cook_Islands",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Cook_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Corsica",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Corsica.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Costa_Rica",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Costa_Rica.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Croatia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Croatia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Cuba",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Cuba.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Curacao",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Curacao.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Cyprus",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Cyprus.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Czech_Republic",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Czech_Republic.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Democratic_Republic_Of_Congo",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Democratic_Republic_Of_Congo.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Denmark",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Denmark.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Djibouti",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Djibouti.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Dominica",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Dominica.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Dominican_Republic",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Dominican_Republic.png"
+    },
+    {
+      "name": "Rounded_Rectangle_East_Timor",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/East_Timor.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Ecuador",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Ecuador.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Egypt",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Egypt.png"
+    },
+    {
+      "name": "Rounded_Rectangle_El_Salvador",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/El_Salvador.png"
+    },
+    {
+      "name": "Rounded_Rectangle_England",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/England.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Equatorial_Guinea",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Equatorial_Guinea.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Eritrea",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Eritrea.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Estonia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Estonia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Ethiopia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Ethiopia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_European_Union",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/European_Union.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Falkland_Islands",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Falkland_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Faroe_Islands",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Faroe_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Fiji",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Fiji.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Finland",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Finland.png"
+    },
+    {
+      "name": "Rounded_Rectangle_France",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/France.png"
+    },
+    {
+      "name": "Rounded_Rectangle_French_Polynesia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/French_Polynesia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Gabon",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Gabon.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Galapagos_Islands",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Galapagos_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Gambia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Gambia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Georgia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Georgia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Germany",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Germany.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Ghana",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Ghana.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Gibraltar",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Gibraltar.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Greece",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Greece.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Greenland",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Greenland.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Grenada",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Grenada.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Guam",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Guam.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Guatemala",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Guatemala.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Guinea",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Guinea.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Guinea_Bissau",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Guinea_Bissau.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Guyana",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Guyana.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Haiti",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Haiti.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Hawaii",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Hawaii.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Honduras",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Honduras.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Hong_Kong",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Hong_Kong.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Hungary",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Hungary.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Iceland",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Iceland.png"
+    },
+    {
+      "name": "Rounded_Rectangle_India",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/India.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Indonesia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Indonesia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Iran",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Iran.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Iraq",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Iraq.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Ireland",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Ireland.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Isle_Of_Man",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Isle_Of_Man.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Israel",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Israel.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Italy",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Italy.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Ivory_Coast",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Ivory_Coast.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Jamaica",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Jamaica.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Japan",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Japan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Jersey",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Jersey.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Jordan",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Jordan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Kazakhstan",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Kazakhstan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Kenya",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Kenya.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Kiribati",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Kiribati.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Kosovo",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Kosovo.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Kuwait",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Kuwait.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Kyrgyzstan",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Kyrgyzstan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Laos",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Laos.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Latvia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Latvia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Lebanon",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Lebanon.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Lesotho",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Lesotho.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Liberia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Liberia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Libya",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Libya.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Liechtenstein",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Liechtenstein.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Lithuania",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Lithuania.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Luxembourg",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Luxembourg.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Macao",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Macao.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Madagascar",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Madagascar.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Madeira",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Madeira.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Malasya",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Malasya.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Malawi",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Malawi.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Maldives",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Maldives.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Mali",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Mali.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Malta",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Malta.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Marshall_Island",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Marshall_Island.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Martinique",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Martinique.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Mauritania",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Mauritania.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Mauritius",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Mauritius.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Melilla",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Melilla.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Mexico",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Mexico.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Micronesia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Micronesia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Moldova",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Moldova.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Monaco",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Monaco.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Mongolia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Mongolia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Montenegro",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Montenegro.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Montserrat",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Montserrat.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Morocco",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Morocco.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Mozambique",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Mozambique.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Myanmar",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Myanmar.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Nagorno_Karabakh_Republic",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Nagorno_Karabakh_Republic.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Namibia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Namibia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Nauru",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Nauru.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Nepal",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Nepal.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Netherlands",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Netherlands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_New_Zealand",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/New_Zealand.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Nicaragua",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Nicaragua.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Niger",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Niger.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Nigeria",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Nigeria.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Niue",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Niue.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Norfolk_Island",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Norfolk_Island.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Northern_Cyprus",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Northern_Cyprus.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Northern_Marianas_Islands",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Northern_Marianas_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_North_Korea",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/North_Korea.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Norway",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Norway.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Oman",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Oman.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Ossetia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Ossetia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Otan",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Otan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Pakistan",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Pakistan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Palau",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Palau.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Palestine",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Palestine.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Panama",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Panama.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Papua_New_Guinea",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Papua_New_Guinea.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Paraguay",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Paraguay.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Peru",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Peru.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Philippines",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Philippines.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Pitcairn_Islands",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Pitcairn_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Portugal",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Portugal.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Puerto_Rico",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Puerto_Rico.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Qatar",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Qatar.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Rapa_Nui",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Rapa_Nui.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Republic_Of_Macedonia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Republic_Of_Macedonia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Republic_Of_Poland",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Republic_Of_Poland.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Republic_Of_The_Congo",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Republic_Of_The_Congo.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Romania",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Romania.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Russia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Russia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Rwanda",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Rwanda.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Saba_Island",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Saba_Island.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sahrawi_Arab_Democratic_Republic",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sahrawi_Arab_Democratic_Republic.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Saint_Kitts_And_Nevis",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Saint_Kitts_And_Nevis.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Samoa",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Samoa.png"
+    },
+    {
+      "name": "Rounded_Rectangle_San_Marino",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/San_Marino.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sao_Tome_And_Prince",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sao_Tome_And_Prince.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sardinia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sardinia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Saudi_Arabia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Saudi_Arabia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Scotland",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Scotland.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Senegal",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Senegal.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Serbia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Serbia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Seychelles",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Seychelles.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sicily",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sicily.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sierra_Leone",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sierra_Leone.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Singapore",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Singapore.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sint_Eustatius",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sint_Eustatius.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sint_Maarten",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sint_Maarten.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Slovakia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Slovakia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Slovenia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Slovenia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Solomon_Islands",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Solomon_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Somalia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Somalia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Somaliland",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Somaliland.png"
+    },
+    {
+      "name": "Rounded_Rectangle_South_Africa",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/South_Africa.png"
+    },
+    {
+      "name": "Rounded_Rectangle_South_Korea",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/South_Korea.png"
+    },
+    {
+      "name": "Rounded_Rectangle_South_Sudan",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/South_Sudan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Spain",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Spain.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sri_Lanka",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sri_Lanka.png"
+    },
+    {
+      "name": "Rounded_Rectangle_St_Barts",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/St_Barts.png"
+    },
+    {
+      "name": "Rounded_Rectangle_St_Lucia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/St_Lucia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_St_Vincent_And_The_Grenadines",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/St_Vincent_And_The_Grenadines.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sudan",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sudan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Suriname",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Suriname.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Swaziland",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Swaziland.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Sweden",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Sweden.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Switzerland",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Switzerland.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Syria",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Syria.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Taiwan",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Taiwan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Tajikistan",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Tajikistan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Tanzania",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Tanzania.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Thailand",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Thailand.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Tibet",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Tibet.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Togo",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Togo.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Tokelau",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Tokelau.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Tonga",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Tonga.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Transnistria",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Transnistria.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Trinidad_And_Tobago",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Trinidad_And_Tobago.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Tunisia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Tunisia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Turkey",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Turkey.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Turkmenistan",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Turkmenistan.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Turks_And_Caicos",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Turks_And_Caicos.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Tuvalu",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Tuvalu.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Uganda",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Uganda.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Ukraine",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Ukraine.png"
+    },
+    {
+      "name": "Rounded_Rectangle_United_Arab_Emirates",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_Arab_Emirates.png"
+    },
+    {
+      "name": "Rounded_Rectangle_United_Kingdom",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_Kingdom.png"
+    },
+    {
+      "name": "Rounded_Rectangle_United_Nations",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_Nations.png"
+    },
+    {
+      "name": "Rounded_Rectangle_United_States",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/United_States.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Uruguay",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Uruguay.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Uzbekistn",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Uzbekistn.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Vanuatu",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Vanuatu.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Vatican_City",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Vatican_City.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Venezuela",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Venezuela.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Vietnam",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Vietnam.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Virgin_Islands",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Virgin_Islands.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Wales",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Wales.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Yemen",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Yemen.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Zambia",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Zambia.png"
+    },
+    {
+      "name": "Rounded_Rectangle_Zimbabwe",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Rounded_Rectangle/Zimbabwe.png"
+    },
+    {
+      "name": "Social_Media_Air_Bnb",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Air_Bnb.png"
+    },
+    {
+      "name": "Social_Media_Amazon",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Amazon.png"
+    },
+    {
+      "name": "Social_Media_Apple",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Apple.png"
+    },
+    {
+      "name": "Social_Media_Badoo",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Badoo.png"
+    },
+    {
+      "name": "Social_Media_Bebo",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Bebo.png"
+    },
+    {
+      "name": "Social_Media_Behance",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Behance.png"
+    },
+    {
+      "name": "Social_Media_Buzznet",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Buzznet.png"
+    },
+    {
+      "name": "Social_Media_Classmates",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Classmates.png"
+    },
+    {
+      "name": "Social_Media_Daily_Motion",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Daily_Motion.png"
+    },
+    {
+      "name": "Social_Media_Delicious",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Delicious.png"
+    },
+    {
+      "name": "Social_Media_deviantART",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/deviantART.png"
+    },
+    {
+      "name": "Social_Media_Diaspora",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Diaspora.png"
+    },
+    {
+      "name": "Social_Media_Dots",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Dots.png"
+    },
+    {
+      "name": "Social_Media_Dribbble",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Dribbble.png"
+    },
+    {
+      "name": "Social_Media_Ello",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Ello.png"
+    },
+    {
+      "name": "Social_Media_Etsy",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Etsy.png"
+    },
+    {
+      "name": "Social_Media_Facebook",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Facebook.png"
+    },
+    {
+      "name": "Social_Media_FilmAffinity",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/FilmAffinity.png"
+    },
+    {
+      "name": "Social_Media_Flickr",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Flickr.png"
+    },
+    {
+      "name": "Social_Media_Foursquare",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Foursquare.png"
+    },
+    {
+      "name": "Social_Media_GitHub",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/GitHub.png"
+    },
+    {
+      "name": "Social_Media_Google_Plus",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Google_Plus.png"
+    },
+    {
+      "name": "Social_Media_Hi5",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Hi5.png"
+    },
+    {
+      "name": "Social_Media_Howcast",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Howcast.png"
+    },
+    {
+      "name": "Social_Media_Instagram",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Instagram.png"
+    },
+    {
+      "name": "Social_Media_Kickstarter",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Kickstarter.png"
+    },
+    {
+      "name": "Social_Media_Lastfm",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Lastfm.png"
+    },
+    {
+      "name": "Social_Media_Line",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Line.png"
+    },
+    {
+      "name": "Social_Media_Linkedin",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Linkedin.png"
+    },
+    {
+      "name": "Social_Media_LiveJournal",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/LiveJournal.png"
+    },
+    {
+      "name": "Social_Media_Medium",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Medium.png"
+    },
+    {
+      "name": "Social_Media_Meetup",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Meetup.png"
+    },
+    {
+      "name": "Social_Media_Myspace",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Myspace.png"
+    },
+    {
+      "name": "Social_Media_NextDoor",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/NextDoor.png"
+    },
+    {
+      "name": "Social_Media_Path",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Path.png"
+    },
+    {
+      "name": "Social_Media_Paypal",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Paypal.png"
+    },
+    {
+      "name": "Social_Media_Periscope",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Periscope.png"
+    },
+    {
+      "name": "Social_Media_Pinterest",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Pinterest.png"
+    },
+    {
+      "name": "Social_Media_Quora",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Quora.png"
+    },
+    {
+      "name": "Social_Media_Reddit",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Reddit.png"
+    },
+    {
+      "name": "Social_Media_RenRen",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/RenRen.png"
+    },
+    {
+      "name": "Social_Media_ReverbNation",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/ReverbNation.png"
+    },
+    {
+      "name": "Social_Media_Sina_Weibo",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Sina_Weibo.png"
+    },
+    {
+      "name": "Social_Media_Skype",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Skype.png"
+    },
+    {
+      "name": "Social_Media_Skyrock",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Skyrock.png"
+    },
+    {
+      "name": "Social_Media_Snapchat",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Snapchat.png"
+    },
+    {
+      "name": "Social_Media_Snapfish",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Snapfish.png"
+    },
+    {
+      "name": "Social_Media_SoundCloud",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/SoundCloud.png"
+    },
+    {
+      "name": "Social_Media_Spotify",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Spotify.png"
+    },
+    {
+      "name": "Social_Media_StumbleUpon",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/StumbleUpon.png"
+    },
+    {
+      "name": "Social_Media_Tagged",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Tagged.png"
+    },
+    {
+      "name": "Social_Media_Taringa",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Taringa.png"
+    },
+    {
+      "name": "Social_Media_Telegram",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Telegram.png"
+    },
+    {
+      "name": "Social_Media_TikTok",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/TikTok.png"
+    },
+    {
+      "name": "Social_Media_Tinder",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Tinder.png"
+    },
+    {
+      "name": "Social_Media_Tout",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Tout.png"
+    },
+    {
+      "name": "Social_Media_TripAdvisor",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/TripAdvisor.png"
+    },
+    {
+      "name": "Social_Media_Tumblr",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Tumblr.png"
+    },
+    {
+      "name": "Social_Media_Twitter",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Twitter.png"
+    },
+    {
+      "name": "Social_Media_Uber",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Uber.png"
+    },
+    {
+      "name": "Social_Media_Viadeo",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Viadeo.png"
+    },
+    {
+      "name": "Social_Media_Vimeo",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Vimeo.png"
+    },
+    {
+      "name": "Social_Media_VK",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/VK.png"
+    },
+    {
+      "name": "Social_Media_We_Heart_It",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/We_Heart_It.png"
+    },
+    {
+      "name": "Social_Media_WhatsApp",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/WhatsApp.png"
+    },
+    {
+      "name": "Social_Media_XING",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/XING.png"
+    },
+    {
+      "name": "Social_Media_Yelp",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/Yelp.png"
+    },
+    {
+      "name": "Social_Media_YouTube",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Social_Media/YouTube.png"
+    },
+    {
+      "name": "Universal_Airport",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Airport.png"
+    },
+    {
+      "name": "Universal_Auto_Speed",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Auto_Speed.png"
+    },
+    {
+      "name": "Universal_Available",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Available.png"
+    },
+    {
+      "name": "Universal_BiliBili",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/BiliBili.png"
+    },
+    {
+      "name": "Universal_Clubhouse",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Clubhouse.png"
+    },
+    {
+      "name": "Universal_DingTalk",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/DingTalk.png"
+    },
+    {
+      "name": "Universal_Final",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Final.png"
+    },
+    {
+      "name": "Universal_Game",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Game.png"
+    },
+    {
+      "name": "Universal_KittyLink",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/KittyLink.png"
+    },
+    {
+      "name": "Universal_Map",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Map.png"
+    },
+    {
+      "name": "Universal_Microsoft",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Microsoft.png"
+    },
+    {
+      "name": "Universal_NetEase",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/NetEase.png"
+    },
+    {
+      "name": "Universal_NetEase_Music",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/NetEase_Music.png"
+    },
+    {
+      "name": "Universal_Netflix",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Netflix.png"
+    },
+    {
+      "name": "Universal_Reject.orig",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Reject.orig.png"
+    },
+    {
+      "name": "Universal_Reject",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Reject.png"
+    },
+    {
+      "name": "Universal_RoundRobin",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/RoundRobin.png"
+    },
+    {
+      "name": "Universal_Select",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Select.png"
+    },
+    {
+      "name": "Universal_Speedtest",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Speedtest.png"
+    },
+    {
+      "name": "Universal_SSID",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/SSID.png"
+    },
+    {
+      "name": "Universal_Steam",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Steam.png"
+    },
+    {
+      "name": "Universal_Streaming",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Streaming.png"
+    },
+    {
+      "name": "Universal_StreamingSE",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/StreamingSE.png"
+    },
+    {
+      "name": "Universal_TAG",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/TAG.png"
+    },
+    {
+      "name": "Universal_Tencent",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Tencent.png"
+    },
+    {
+      "name": "Universal_TencentVideo",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/TencentVideo.png"
+    },
+    {
+      "name": "Universal_Video",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Video.png"
+    },
+    {
+      "name": "Universal_WeChat",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/WeChat.png"
+    },
+    {
+      "name": "Universal_YTOO",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/YTOO.png"
+    },
+    {
+      "name": "Universal_Zoom",
+      "url": "https://fastly.jsdelivr.net/gh/Semporia/Hand-Painted-icon@master/Universal/Zoom.png"
+    }
+  ]
+}

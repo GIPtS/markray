@@ -1,0 +1,2942 @@
+{
+  "name": "mini",
+  "description": "Design by Orz-3",
+  "icons": [
+    {
+      "name": "Color_10000",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/10000.png"
+    },
+    {
+      "name": "Color_10010",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/10010.png"
+    },
+    {
+      "name": "Color_10086",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/10086.png"
+    },
+    {
+      "name": "Color_10086fee",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/10086fee.png"
+    },
+    {
+      "name": "Color_115",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/115.png"
+    },
+    {
+      "name": "Color_12306",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/12306.png"
+    },
+    {
+      "name": "Color_163GameVip",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/163GameVip.png"
+    },
+    {
+      "name": "Color_52pj",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/52pj.png"
+    },
+    {
+      "name": "Color_AAEX",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/AAEX.png"
+    },
+    {
+      "name": "Color_acfun",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/acfun.png"
+    },
+    {
+      "name": "Color_Adblock",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Adblock.png"
+    },
+    {
+      "name": "Color_AEX",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/AEX.png"
+    },
+    {
+      "name": "Color_airport",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/airport.png"
+    },
+    {
+      "name": "Color_alipay",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/alipay.png"
+    },
+    {
+      "name": "Color_Amy",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Amy.png"
+    },
+    {
+      "name": "Color_angelalign",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/angelalign.png"
+    },
+    {
+      "name": "Color_apktw",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/apktw.png"
+    },
+    {
+      "name": "Color_Apple",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Apple.png"
+    },
+    {
+      "name": "Color_AppleTV",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/AppleTV.png"
+    },
+    {
+      "name": "Color_appstore",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/appstore.png"
+    },
+    {
+      "name": "Color_Ark",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Ark.png"
+    },
+    {
+      "name": "Color_ASN",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/ASN.png"
+    },
+    {
+      "name": "Color_AU",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/AU.png"
+    },
+    {
+      "name": "Color_Auto",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Auto.png"
+    },
+    {
+      "name": "Color_Available",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Available.png"
+    },
+    {
+      "name": "Color_Bahamut",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Bahamut.png"
+    },
+    {
+      "name": "Color_baidu",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/baidu.png"
+    },
+    {
+      "name": "Color_bcz",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/bcz.png"
+    },
+    {
+      "name": "Color_Bili",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Bili.png"
+    },
+    {
+      "name": "Color_bilibili",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/bilibili.png"
+    },
+    {
+      "name": "Color_Bing",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Bing.png"
+    },
+    {
+      "name": "Color_birthday",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/birthday.png"
+    },
+    {
+      "name": "Color_Bitcloud",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Bitcloud.png"
+    },
+    {
+      "name": "Color_biyao",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/biyao.png"
+    },
+    {
+      "name": "Color_Blibee",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Blibee.png"
+    },
+    {
+      "name": "Color_Blink",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Blink.png"
+    },
+    {
+      "name": "Color_Boom",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Boom.png"
+    },
+    {
+      "name": "Color_Boslife",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Boslife.png"
+    },
+    {
+      "name": "Color_box",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/box.png"
+    },
+    {
+      "name": "Color_bubei",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/bubei.png"
+    },
+    {
+      "name": "Color_Bywave",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Bywave.png"
+    },
+    {
+      "name": "Color_CA",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/CA.png"
+    },
+    {
+      "name": "Color_caiyun",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/caiyun.png"
+    },
+    {
+      "name": "Color_calendar",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/calendar.png"
+    },
+    {
+      "name": "Color_Catnet",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Catnet.png"
+    },
+    {
+      "name": "Color_CCCat",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/CCCat.png"
+    },
+    {
+      "name": "Color_China",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/China.png"
+    },
+    {
+      "name": "Color_Clubhouse",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Clubhouse.png"
+    },
+    {
+      "name": "Color_Cm",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Cm.png"
+    },
+    {
+      "name": "Color_cmbchina",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/cmbchina.png"
+    },
+    {
+      "name": "Color_CN",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/CN.png"
+    },
+    {
+      "name": "Color_CNIX",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/CNIX.png"
+    },
+    {
+      "name": "Color_Coco",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Coco.png"
+    },
+    {
+      "name": "Color_Cord",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Cord.png"
+    },
+    {
+      "name": "Color_COVID-19",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/COVID-19.png"
+    },
+    {
+      "name": "Color_csdn",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/csdn.png"
+    },
+    {
+      "name": "Color_ctrip",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/ctrip.png"
+    },
+    {
+      "name": "Color_Cylink",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Cylink.png"
+    },
+    {
+      "name": "Color_daysmatter",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/daysmatter.png"
+    },
+    {
+      "name": "Color_dbsj",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/dbsj.png"
+    },
+    {
+      "name": "Color_DE",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/DE.png"
+    },
+    {
+      "name": "Color_Dianliang",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Dianliang.png"
+    },
+    {
+      "name": "Color_dianshijia",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/dianshijia.png"
+    },
+    {
+      "name": "Color_didi",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/didi.png"
+    },
+    {
+      "name": "Color_dingtalk",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/dingtalk.png"
+    },
+    {
+      "name": "Color_Discovery",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Discovery.png"
+    },
+    {
+      "name": "Color_DisneyPlus",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/DisneyPlus.png"
+    },
+    {
+      "name": "Color_Dler",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Dler.png"
+    },
+    {
+      "name": "Color_DLK",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/DLK.png"
+    },
+    {
+      "name": "Color_Domino",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Domino.png"
+    },
+    {
+      "name": "Color_dongqiudi",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/dongqiudi.png"
+    },
+    {
+      "name": "Color_douyu",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/douyu.png"
+    },
+    {
+      "name": "Color_Duang",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Duang.png"
+    },
+    {
+      "name": "Color_Dukou",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Dukou.png"
+    },
+    {
+      "name": "Color_duokan",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/duokan.png"
+    },
+    {
+      "name": "Color_elem",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/elem.png"
+    },
+    {
+      "name": "Color_Element",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Element.png"
+    },
+    {
+      "name": "Color_elong",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/elong.png"
+    },
+    {
+      "name": "Color_Emby",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Emby.png"
+    },
+    {
+      "name": "Color_Enet",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Enet.png"
+    },
+    {
+      "name": "Color_Enterprise",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Enterprise.png"
+    },
+    {
+      "name": "Color_epic",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/epic.png"
+    },
+    {
+      "name": "Color_everphoto",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/everphoto.png"
+    },
+    {
+      "name": "Color_exchangerate",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/exchangerate.png"
+    },
+    {
+      "name": "Color_Exflux",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Exflux.png"
+    },
+    {
+      "name": "Color_fandeng",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/fandeng.png"
+    },
+    {
+      "name": "Color_Fastfish",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Fastfish.png"
+    },
+    {
+      "name": "Color_Fastlink",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Fastlink.png"
+    },
+    {
+      "name": "Color_Fastnode",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Fastnode.png"
+    },
+    {
+      "name": "Color_fcz",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/fcz.png"
+    },
+    {
+      "name": "Color_feng",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/feng.png"
+    },
+    {
+      "name": "Color_fenqile",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/fenqile.png"
+    },
+    {
+      "name": "Color_Final",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Final.png"
+    },
+    {
+      "name": "Color_Flower",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Flower.png"
+    },
+    {
+      "name": "Color_flyertea",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/flyertea.png"
+    },
+    {
+      "name": "Color_Flyint",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Flyint.png"
+    },
+    {
+      "name": "Color_FNF",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/FNF.png"
+    },
+    {
+      "name": "Color_FR",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/FR.png"
+    },
+    {
+      "name": "Color_FRANXX",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/FRANXX.png"
+    },
+    {
+      "name": "Color_funboat",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/funboat.png"
+    },
+    {
+      "name": "Color_GaCloud",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/GaCloud.png"
+    },
+    {
+      "name": "Color_GAME",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/GAME.png"
+    },
+    {
+      "name": "Color_gdoil",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/gdoil.png"
+    },
+    {
+      "name": "Color_geekhub",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/geekhub.png"
+    },
+    {
+      "name": "Color_github",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/github.png"
+    },
+    {
+      "name": "Color_GLaDOS",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/GLaDOS.png"
+    },
+    {
+      "name": "Color_Global",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Global.png"
+    },
+    {
+      "name": "Color_Godetia",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Godetia.png"
+    },
+    {
+      "name": "Color_Google",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Google.png"
+    },
+    {
+      "name": "Color_GoogleDrive",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/GoogleDrive.png"
+    },
+    {
+      "name": "Color_Guguex",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Guguex.png"
+    },
+    {
+      "name": "Color_haidilao",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/haidilao.png"
+    },
+    {
+      "name": "Color_HBO",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/HBO.png"
+    },
+    {
+      "name": "Color_hdhyc",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/hdhyc.png"
+    },
+    {
+      "name": "Color_hellbike",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/hellbike.png"
+    },
+    {
+      "name": "Color_heybox",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/heybox.png"
+    },
+    {
+      "name": "Color_historyToday",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/historyToday.png"
+    },
+    {
+      "name": "Color_Hitun",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Hitun.png"
+    },
+    {
+      "name": "Color_HK",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/HK.png"
+    },
+    {
+      "name": "Color_hot",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/hot.png"
+    },
+    {
+      "name": "Color_htt",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/htt.png"
+    },
+    {
+      "name": "Color_Hulu",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Hulu.png"
+    },
+    {
+      "name": "Color_Hxlm",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Hxlm.png"
+    },
+    {
+      "name": "Color_hycan",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/hycan.png"
+    },
+    {
+      "name": "Color_icbc",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/icbc.png"
+    },
+    {
+      "name": "Color_idaily",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/idaily.png"
+    },
+    {
+      "name": "Color_Imm",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Imm.png"
+    },
+    {
+      "name": "Color_Instagram",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Instagram.png"
+    },
+    {
+      "name": "Color_iQIYI",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/iQIYI.png"
+    },
+    {
+      "name": "Color_ithome",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/ithome.png"
+    },
+    {
+      "name": "Color_jd",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/jd.png"
+    },
+    {
+      "name": "Color_jdczf",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/jdczf.png"
+    },
+    {
+      "name": "Color_jddj",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/jddj.png"
+    },
+    {
+      "name": "Color_jdds",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/jdds.png"
+    },
+    {
+      "name": "Color_jegotrip",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/jegotrip.png"
+    },
+    {
+      "name": "Color_jingxi",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/jingxi.png"
+    },
+    {
+      "name": "Color_jiumu",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/jiumu.png"
+    },
+    {
+      "name": "Color_JP",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/JP.png"
+    },
+    {
+      "name": "Color_jrtt",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/jrtt.png"
+    },
+    {
+      "name": "Color_Kache",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Kache.png"
+    },
+    {
+      "name": "Color_Kafka",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Kafka.png"
+    },
+    {
+      "name": "Color_Kedou",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Kedou.png"
+    },
+    {
+      "name": "Color_KR",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/KR.png"
+    },
+    {
+      "name": "Color_Kuai",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Kuai.png"
+    },
+    {
+      "name": "Color_KuaiKan",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/KuaiKan.png"
+    },
+    {
+      "name": "Color_kuaishou",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/kuaishou.png"
+    },
+    {
+      "name": "Color_LineTV",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/LineTV.png"
+    },
+    {
+      "name": "Color_liwo",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/liwo.png"
+    },
+    {
+      "name": "Color_LiYing",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/LiYing.png"
+    },
+    {
+      "name": "Color_lkyl",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/lkyl.png"
+    },
+    {
+      "name": "Color_lol",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/lol.png"
+    },
+    {
+      "name": "Color_loon",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/loon.png"
+    },
+    {
+      "name": "Color_lxhealth",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/lxhealth.png"
+    },
+    {
+      "name": "Color_lxsj",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/lxsj.png"
+    },
+    {
+      "name": "Color_manga",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/manga.png"
+    },
+    {
+      "name": "Color_Manual",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Manual.png"
+    },
+    {
+      "name": "Color_maomicd",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/maomicd.png"
+    },
+    {
+      "name": "Color_maoyan",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/maoyan.png"
+    },
+    {
+      "name": "Color_Maying",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Maying.png"
+    },
+    {
+      "name": "Color_mcdd",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/mcdd.png"
+    },
+    {
+      "name": "Color_MDSS",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/MDSS.png"
+    },
+    {
+      "name": "Color_meituan",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/meituan.png"
+    },
+    {
+      "name": "Color_MGNB",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/MGNB.png"
+    },
+    {
+      "name": "Color_mgtv",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/mgtv.png"
+    },
+    {
+      "name": "Color_Miao",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Miao.png"
+    },
+    {
+      "name": "Color_Mickey",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Mickey.png"
+    },
+    {
+      "name": "Color_Microsoft",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Microsoft.png"
+    },
+    {
+      "name": "Color_midu",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/midu.png"
+    },
+    {
+      "name": "Color_mihoyo",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/mihoyo.png"
+    },
+    {
+      "name": "Color_Mimemi",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Mimemi.png"
+    },
+    {
+      "name": "Color_MO",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/MO.png"
+    },
+    {
+      "name": "Color_moji",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/moji.png"
+    },
+    {
+      "name": "Color_momo",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/momo.png"
+    },
+    {
+      "name": "Color_MovieCalendar",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/MovieCalendar.png"
+    },
+    {
+      "name": "Color_Muchang",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Muchang.png"
+    },
+    {
+      "name": "Color_muchong",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/muchong.png"
+    },
+    {
+      "name": "Color_mydigit",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/mydigit.png"
+    },
+    {
+      "name": "Color_mygmc",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/mygmc.png"
+    },
+    {
+      "name": "Color_Naixue",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Naixue.png"
+    },
+    {
+      "name": "Color_nanoPort",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/nanoPort.png"
+    },
+    {
+      "name": "Color_nasa",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/nasa.png"
+    },
+    {
+      "name": "Color_Netease",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Netease.png"
+    },
+    {
+      "name": "Color_neteasemusic",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/neteasemusic.png"
+    },
+    {
+      "name": "Color_neteasenews",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/neteasenews.png"
+    },
+    {
+      "name": "Color_Netflix",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Netflix.png"
+    },
+    {
+      "name": "Color_Nex",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Nex.png"
+    },
+    {
+      "name": "Color_nfzm",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/nfzm.png"
+    },
+    {
+      "name": "Color_nga",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/nga.png"
+    },
+    {
+      "name": "Color_nio",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/nio.png"
+    },
+    {
+      "name": "Color_noteyoudao",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/noteyoudao.png"
+    },
+    {
+      "name": "Color_Np",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Np.png"
+    },
+    {
+      "name": "Color_NSFW",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/NSFW.png"
+    },
+    {
+      "name": "Color_Nucleus",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Nucleus.png"
+    },
+    {
+      "name": "Color_Oclean",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Oclean.png"
+    },
+    {
+      "name": "Color_OpenAI",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/OpenAI.png"
+    },
+    {
+      "name": "Color_Orz-3",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Orz-3.png"
+    },
+    {
+      "name": "Color_OvO",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/OvO.png"
+    },
+    {
+      "name": "Color_Pacifique",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Pacifique.png"
+    },
+    {
+      "name": "Color_pagoda",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/pagoda.png"
+    },
+    {
+      "name": "Color_Paoluz",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Paoluz.png"
+    },
+    {
+      "name": "Color_Paramount",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Paramount.png"
+    },
+    {
+      "name": "Color_Paypal",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Paypal.png"
+    },
+    {
+      "name": "Color_Personal",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Personal.png"
+    },
+    {
+      "name": "Color_Piao",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Piao.png"
+    },
+    {
+      "name": "Color_PLUS",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/PLUS.png"
+    },
+    {
+      "name": "Color_Pornhub",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Pornhub.png"
+    },
+    {
+      "name": "Color_PrimeVideo",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/PrimeVideo.png"
+    },
+    {
+      "name": "Color_Prpr",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Prpr.png"
+    },
+    {
+      "name": "Color_PSN",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/PSN.png"
+    },
+    {
+      "name": "Color_pupu",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/pupu.png"
+    },
+    {
+      "name": "Color_qczj",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/qczj.png"
+    },
+    {
+      "name": "Color_qimao",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/qimao.png"
+    },
+    {
+      "name": "Color_qktx",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/qktx.png"
+    },
+    {
+      "name": "Color_qkyl",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/qkyl.png"
+    },
+    {
+      "name": "Color_qmkg",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/qmkg.png"
+    },
+    {
+      "name": "Color_QQ",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/QQ.png"
+    },
+    {
+      "name": "Color_qqmusic",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/qqmusic.png"
+    },
+    {
+      "name": "Color_QQRead",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/QQRead.png"
+    },
+    {
+      "name": "Color_qqvip",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/qqvip.png"
+    },
+    {
+      "name": "Color_qtt",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/qtt.png"
+    },
+    {
+      "name": "Color_quantumultx",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/quantumultx.png"
+    },
+    {
+      "name": "Color_qunar",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/qunar.png"
+    },
+    {
+      "name": "Color_quwalk",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/quwalk.png"
+    },
+    {
+      "name": "Color_Renzhe",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Renzhe.png"
+    },
+    {
+      "name": "Color_RIP",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/RIP.png"
+    },
+    {
+      "name": "Color_Rookie",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Rookie.png"
+    },
+    {
+      "name": "Color_Roundrobin",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Roundrobin.png"
+    },
+    {
+      "name": "Color_rrtv",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/rrtv.png"
+    },
+    {
+      "name": "Color_RU",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/RU.png"
+    },
+    {
+      "name": "Color_SaySS",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/SaySS.png"
+    },
+    {
+      "name": "Color_SCTC",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/SCTC.png"
+    },
+    {
+      "name": "Color_sdc",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/sdc.png"
+    },
+    {
+      "name": "Color_sfexpress",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/sfexpress.png"
+    },
+    {
+      "name": "Color_SG",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/SG.png"
+    },
+    {
+      "name": "Color_shadowrocket",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/shadowrocket.png"
+    },
+    {
+      "name": "Color_Shandian",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Shandian.png"
+    },
+    {
+      "name": "Color_sinanews",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/sinanews.png"
+    },
+    {
+      "name": "Color_Situ",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Situ.png"
+    },
+    {
+      "name": "Color_sjdj",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/sjdj.png"
+    },
+    {
+      "name": "Color_Skicat",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Skicat.png"
+    },
+    {
+      "name": "Color_smzdm",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/smzdm.png"
+    },
+    {
+      "name": "Color_Socloud",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Socloud.png"
+    },
+    {
+      "name": "Color_SONY",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/SONY.png"
+    },
+    {
+      "name": "Color_Speedtest",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Speedtest.png"
+    },
+    {
+      "name": "Color_Spotify",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Spotify.png"
+    },
+    {
+      "name": "Color_SS",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/SS.png"
+    },
+    {
+      "name": "Color_SSID",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/SSID.png"
+    },
+    {
+      "name": "Color_SSlinks",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/SSlinks.png"
+    },
+    {
+      "name": "Color_Ssp",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Ssp.png"
+    },
+    {
+      "name": "Color_SSR",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/SSR.png"
+    },
+    {
+      "name": "Color_stash",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/stash.png"
+    },
+    {
+      "name": "Color_Static",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Static.png"
+    },
+    {
+      "name": "Color_STC",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/STC.png"
+    },
+    {
+      "name": "Color_Steam",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Steam.png"
+    },
+    {
+      "name": "Color_Streaming",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Streaming.png"
+    },
+    {
+      "name": "Color_StreamingCN",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/StreamingCN.png"
+    },
+    {
+      "name": "Color_StreamingSE",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/StreamingSE.png"
+    },
+    {
+      "name": "Color_studygolang",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/studygolang.png"
+    },
+    {
+      "name": "Color_Suda",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Suda.png"
+    },
+    {
+      "name": "Color_Sun",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Sun.png"
+    },
+    {
+      "name": "Color_suning",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/suning.png"
+    },
+    {
+      "name": "Color_surge",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/surge.png"
+    },
+    {
+      "name": "Color_SWCloud",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/SWCloud.png"
+    },
+    {
+      "name": "Color_Team",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Team.png"
+    },
+    {
+      "name": "Color_telecominfinty",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/telecominfinty.png"
+    },
+    {
+      "name": "Color_Telegram",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Telegram.png"
+    },
+    {
+      "name": "Color_testflight",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/testflight.png"
+    },
+    {
+      "name": "Color_tgpic",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/tgpic.png"
+    },
+    {
+      "name": "Color_TH",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/TH.png"
+    },
+    {
+      "name": "Color_thg",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/thg.png"
+    },
+    {
+      "name": "Color_Thunder",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Thunder.png"
+    },
+    {
+      "name": "Color_tieba",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/tieba.png"
+    },
+    {
+      "name": "Color_TikTok",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/TikTok.png"
+    },
+    {
+      "name": "Color_time",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/time.png"
+    },
+    {
+      "name": "Color_tongc",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/tongc.png"
+    },
+    {
+      "name": "Color_Touhou",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Touhou.png"
+    },
+    {
+      "name": "Color_TR",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/TR.png"
+    },
+    {
+      "name": "Color_translate",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/translate.png"
+    },
+    {
+      "name": "Color_Trojan",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Trojan.png"
+    },
+    {
+      "name": "Color_ttwkxcx",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/ttwkxcx.png"
+    },
+    {
+      "name": "Color_tuhu",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/tuhu.png"
+    },
+    {
+      "name": "Color_TW",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/TW.png"
+    },
+    {
+      "name": "Color_Twitter",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Twitter.png"
+    },
+    {
+      "name": "Color_txnews",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/txnews.png"
+    },
+    {
+      "name": "Color_UK",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/UK.png"
+    },
+    {
+      "name": "Color_umer",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/umer.png"
+    },
+    {
+      "name": "Color_umetrip",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/umetrip.png"
+    },
+    {
+      "name": "Color_UN",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/UN.png"
+    },
+    {
+      "name": "Color_Unicorn",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Unicorn.png"
+    },
+    {
+      "name": "Color_unipay",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/unipay.png"
+    },
+    {
+      "name": "Color_Urltest",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Urltest.png"
+    },
+    {
+      "name": "Color_US",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/US.png"
+    },
+    {
+      "name": "Color_v2ex",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/v2ex.png"
+    },
+    {
+      "name": "Color_V2ray",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/V2ray.png"
+    },
+    {
+      "name": "Color_V2tun",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/V2tun.png"
+    },
+    {
+      "name": "Color_videoqq",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/videoqq.png"
+    },
+    {
+      "name": "Color_VN",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/VN.png"
+    },
+    {
+      "name": "Color_Vpn",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Vpn.png"
+    },
+    {
+      "name": "Color_Wallless",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Wallless.png"
+    },
+    {
+      "name": "Color_wanda",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/wanda.png"
+    },
+    {
+      "name": "Color_weather",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/weather.png"
+    },
+    {
+      "name": "Color_weibo",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/weibo.png"
+    },
+    {
+      "name": "Color_WestData",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/WestData.png"
+    },
+    {
+      "name": "Color_WIFI",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/WIFI.png"
+    },
+    {
+      "name": "Color_wmmeituan",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/wmmeituan.png"
+    },
+    {
+      "name": "Color_wps",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/wps.png"
+    },
+    {
+      "name": "Color_wsxq",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/wsxq.png"
+    },
+    {
+      "name": "Color_wxdaka",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/wxdaka.png"
+    },
+    {
+      "name": "Color_wykl",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/wykl.png"
+    },
+    {
+      "name": "Color_Xair",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Xair.png"
+    },
+    {
+      "name": "Color_XD",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/XD.png"
+    },
+    {
+      "name": "Color_xiaomiyp",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/xiaomiyp.png"
+    },
+    {
+      "name": "Color_ximalaya",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/ximalaya.png"
+    },
+    {
+      "name": "Color_Xingmeng",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Xingmeng.png"
+    },
+    {
+      "name": "Color_XTunnel",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/XTunnel.png"
+    },
+    {
+      "name": "Color_xxys",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/xxys.png"
+    },
+    {
+      "name": "Color_yanxuan",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/yanxuan.png"
+    },
+    {
+      "name": "Color_yiLi",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/yiLi.png"
+    },
+    {
+      "name": "Color_ymatou",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/ymatou.png"
+    },
+    {
+      "name": "Color_youth",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/youth.png"
+    },
+    {
+      "name": "Color_YouTube",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/YouTube.png"
+    },
+    {
+      "name": "Color_Ytoo",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Ytoo.png"
+    },
+    {
+      "name": "Color_Yunyi",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Yunyi.png"
+    },
+    {
+      "name": "Color_Ywhl",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Ywhl.png"
+    },
+    {
+      "name": "Color_yzkb",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/yzkb.png"
+    },
+    {
+      "name": "Color_zaker",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/zaker.png"
+    },
+    {
+      "name": "Color_Zhs",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/Zhs.png"
+    },
+    {
+      "name": "Color_zimuzu",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/zimuzu.png"
+    },
+    {
+      "name": "Color_ZMTeacher",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/ZMTeacher.png"
+    },
+    {
+      "name": "Color_zongheng",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/zongheng.png"
+    },
+    {
+      "name": "Color_zscdb",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/zscdb.png"
+    },
+    {
+      "name": "Color_zsfc",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/zsfc.png"
+    },
+    {
+      "name": "Color_zxhc",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/zxhc.png"
+    },
+    {
+      "name": "Color_zymk",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Color/zymk.png"
+    },
+    {
+      "name": "Dark_10000",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/10000.png"
+    },
+    {
+      "name": "Dark_10010",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/10010.png"
+    },
+    {
+      "name": "Dark_10086",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/10086.png"
+    },
+    {
+      "name": "Dark_10086fee",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/10086fee.png"
+    },
+    {
+      "name": "Dark_115",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/115.png"
+    },
+    {
+      "name": "Dark_12306",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/12306.png"
+    },
+    {
+      "name": "Dark_163GameVip",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/163GameVip.png"
+    },
+    {
+      "name": "Dark_52pj",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/52pj.png"
+    },
+    {
+      "name": "Dark_AAEX",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/AAEX.png"
+    },
+    {
+      "name": "Dark_AbemaTV",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/AbemaTV.png"
+    },
+    {
+      "name": "Dark_acfun",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/acfun.png"
+    },
+    {
+      "name": "Dark_Advertising",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Advertising.png"
+    },
+    {
+      "name": "Dark_AE",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/AE.png"
+    },
+    {
+      "name": "Dark_AEX",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/AEX.png"
+    },
+    {
+      "name": "Dark_airport",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/airport.png"
+    },
+    {
+      "name": "Dark_alipay",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/alipay.png"
+    },
+    {
+      "name": "Dark_All-4",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/All-4.png"
+    },
+    {
+      "name": "Dark_Amy",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Amy.png"
+    },
+    {
+      "name": "Dark_angelalign",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/angelalign.png"
+    },
+    {
+      "name": "Dark_anycast",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/anycast.png"
+    },
+    {
+      "name": "Dark_apktw",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/apktw.png"
+    },
+    {
+      "name": "Dark_Apple",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Apple.png"
+    },
+    {
+      "name": "Dark_appstore",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/appstore.png"
+    },
+    {
+      "name": "Dark_AR",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/AR.png"
+    },
+    {
+      "name": "Dark_Ark",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Ark.png"
+    },
+    {
+      "name": "Dark_ASN",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/ASN.png"
+    },
+    {
+      "name": "Dark_AU",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/AU.png"
+    },
+    {
+      "name": "Dark_available",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/available.png"
+    },
+    {
+      "name": "Dark_AWS",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/AWS.png"
+    },
+    {
+      "name": "Dark_AZ",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/AZ.png"
+    },
+    {
+      "name": "Dark_Azure",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Azure.png"
+    },
+    {
+      "name": "Dark_Bahamut",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Bahamut.png"
+    },
+    {
+      "name": "Dark_baidu",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/baidu.png"
+    },
+    {
+      "name": "Dark_BBC-iPlayer",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/BBC-iPlayer.png"
+    },
+    {
+      "name": "Dark_bcz",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/bcz.png"
+    },
+    {
+      "name": "Dark_BG",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/BG.png"
+    },
+    {
+      "name": "Dark_BGP",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/BGP.png"
+    },
+    {
+      "name": "Dark_bilibili",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/bilibili.png"
+    },
+    {
+      "name": "Dark_birthday",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/birthday.png"
+    },
+    {
+      "name": "Dark_Bitcloud",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Bitcloud.png"
+    },
+    {
+      "name": "Dark_biyao",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/biyao.png"
+    },
+    {
+      "name": "Dark_Blibee",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Blibee.png"
+    },
+    {
+      "name": "Dark_Blink",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Blink.png"
+    },
+    {
+      "name": "Dark_Boom",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Boom.png"
+    },
+    {
+      "name": "Dark_Boslife",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Boslife.png"
+    },
+    {
+      "name": "Dark_box",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/box.png"
+    },
+    {
+      "name": "Dark_BR",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/BR.png"
+    },
+    {
+      "name": "Dark_bubei",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/bubei.png"
+    },
+    {
+      "name": "Dark_Bywave",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Bywave.png"
+    },
+    {
+      "name": "Dark_CA",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/CA.png"
+    },
+    {
+      "name": "Dark_caiyun",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/caiyun.png"
+    },
+    {
+      "name": "Dark_calendar",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/calendar.png"
+    },
+    {
+      "name": "Dark_Catnet",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Catnet.png"
+    },
+    {
+      "name": "Dark_CCCat",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/CCCat.png"
+    },
+    {
+      "name": "Dark_CH",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/CH.png"
+    },
+    {
+      "name": "Dark_China",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/China.png"
+    },
+    {
+      "name": "Dark_Cm",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Cm.png"
+    },
+    {
+      "name": "Dark_cmbchina",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/cmbchina.png"
+    },
+    {
+      "name": "Dark_CN",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/CN.png"
+    },
+    {
+      "name": "Dark_CNIX",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/CNIX.png"
+    },
+    {
+      "name": "Dark_Coco",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Coco.png"
+    },
+    {
+      "name": "Dark_Cord",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Cord.png"
+    },
+    {
+      "name": "Dark_COVID-19",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/COVID-19.png"
+    },
+    {
+      "name": "Dark_csdn",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/csdn.png"
+    },
+    {
+      "name": "Dark_ctrip",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/ctrip.png"
+    },
+    {
+      "name": "Dark_Cylink",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Cylink.png"
+    },
+    {
+      "name": "Dark_CZ",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/CZ.png"
+    },
+    {
+      "name": "Dark_daysmatter",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/daysmatter.png"
+    },
+    {
+      "name": "Dark_DAZN",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/DAZN.png"
+    },
+    {
+      "name": "Dark_dbsj",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/dbsj.png"
+    },
+    {
+      "name": "Dark_DE",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/DE.png"
+    },
+    {
+      "name": "Dark_Deezer",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Deezer.png"
+    },
+    {
+      "name": "Dark_Dianliang",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Dianliang.png"
+    },
+    {
+      "name": "Dark_dianshijia",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/dianshijia.png"
+    },
+    {
+      "name": "Dark_didi",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/didi.png"
+    },
+    {
+      "name": "Dark_dingtalk",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/dingtalk.png"
+    },
+    {
+      "name": "Dark_direct",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/direct.png"
+    },
+    {
+      "name": "Dark_DisneyPlus",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/DisneyPlus.png"
+    },
+    {
+      "name": "Dark_Dler",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Dler.png"
+    },
+    {
+      "name": "Dark_DLK",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/DLK.png"
+    },
+    {
+      "name": "Dark_DMM",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/DMM.png"
+    },
+    {
+      "name": "Dark_Domino",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Domino.png"
+    },
+    {
+      "name": "Dark_dongqiudi",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/dongqiudi.png"
+    },
+    {
+      "name": "Dark_douyu",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/douyu.png"
+    },
+    {
+      "name": "Dark_download",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/download.png"
+    },
+    {
+      "name": "Dark_Duang",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Duang.png"
+    },
+    {
+      "name": "Dark_Dukou",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Dukou.png"
+    },
+    {
+      "name": "Dark_duokan",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/duokan.png"
+    },
+    {
+      "name": "Dark_eastCN",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/eastCN.png"
+    },
+    {
+      "name": "Dark_elem",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/elem.png"
+    },
+    {
+      "name": "Dark_Element",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Element.png"
+    },
+    {
+      "name": "Dark_elong",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/elong.png"
+    },
+    {
+      "name": "Dark_emby",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/emby.png"
+    },
+    {
+      "name": "Dark_encoreTVB",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/encoreTVB.png"
+    },
+    {
+      "name": "Dark_Enet",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Enet.png"
+    },
+    {
+      "name": "Dark_Enterprise",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Enterprise.png"
+    },
+    {
+      "name": "Dark_epic",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/epic.png"
+    },
+    {
+      "name": "Dark_everphoto",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/everphoto.png"
+    },
+    {
+      "name": "Dark_exchangerate",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/exchangerate.png"
+    },
+    {
+      "name": "Dark_Exflux",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Exflux.png"
+    },
+    {
+      "name": "Dark_fandeng",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/fandeng.png"
+    },
+    {
+      "name": "Dark_Fastfish",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Fastfish.png"
+    },
+    {
+      "name": "Dark_Fastlink",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Fastlink.png"
+    },
+    {
+      "name": "Dark_Fastnode",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Fastnode.png"
+    },
+    {
+      "name": "Dark_fcz",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/fcz.png"
+    },
+    {
+      "name": "Dark_feng",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/feng.png"
+    },
+    {
+      "name": "Dark_fenqile",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/fenqile.png"
+    },
+    {
+      "name": "Dark_Final",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Final.png"
+    },
+    {
+      "name": "Dark_Flower",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Flower.png"
+    },
+    {
+      "name": "Dark_flyertea",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/flyertea.png"
+    },
+    {
+      "name": "Dark_Flyint",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Flyint.png"
+    },
+    {
+      "name": "Dark_FNF",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/FNF.png"
+    },
+    {
+      "name": "Dark_FOX-NOW",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/FOX-NOW.png"
+    },
+    {
+      "name": "Dark_FOXPlus",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/FOXPlus.png"
+    },
+    {
+      "name": "Dark_FR",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/FR.png"
+    },
+    {
+      "name": "Dark_FRANXX",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/FRANXX.png"
+    },
+    {
+      "name": "Dark_funboat",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/funboat.png"
+    },
+    {
+      "name": "Dark_GaCloud",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/GaCloud.png"
+    },
+    {
+      "name": "Dark_game",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/game.png"
+    },
+    {
+      "name": "Dark_gamez",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/gamez.png"
+    },
+    {
+      "name": "Dark_GCP",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/GCP.png"
+    },
+    {
+      "name": "Dark_gdoil",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/gdoil.png"
+    },
+    {
+      "name": "Dark_geekhub",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/geekhub.png"
+    },
+    {
+      "name": "Dark_github",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/github.png"
+    },
+    {
+      "name": "Dark_GLaDOS",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/GLaDOS.png"
+    },
+    {
+      "name": "Dark_Global",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Global.png"
+    },
+    {
+      "name": "Dark_Godetia",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Godetia.png"
+    },
+    {
+      "name": "Dark_Google",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Google.png"
+    },
+    {
+      "name": "Dark_Guguex",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Guguex.png"
+    },
+    {
+      "name": "Dark_haidilao",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/haidilao.png"
+    },
+    {
+      "name": "Dark_HBO-GO-HKG",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/HBO-GO-HKG.png"
+    },
+    {
+      "name": "Dark_HBO",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/HBO.png"
+    },
+    {
+      "name": "Dark_hdhyc",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/hdhyc.png"
+    },
+    {
+      "name": "Dark_hellbike",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/hellbike.png"
+    },
+    {
+      "name": "Dark_heybox",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/heybox.png"
+    },
+    {
+      "name": "Dark_high",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/high.png"
+    },
+    {
+      "name": "Dark_Hijacking",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Hijacking.png"
+    },
+    {
+      "name": "Dark_himalaya",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/himalaya.png"
+    },
+    {
+      "name": "Dark_historyToday",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/historyToday.png"
+    },
+    {
+      "name": "Dark_Hitun",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Hitun.png"
+    },
+    {
+      "name": "Dark_HK",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/HK.png"
+    },
+    {
+      "name": "Dark_hot",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/hot.png"
+    },
+    {
+      "name": "Dark_htt",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/htt.png"
+    },
+    {
+      "name": "Dark_HU",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/HU.png"
+    },
+    {
+      "name": "Dark_Hulu",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Hulu.png"
+    },
+    {
+      "name": "Dark_HWTV",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/HWTV.png"
+    },
+    {
+      "name": "Dark_Hxlm",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Hxlm.png"
+    },
+    {
+      "name": "Dark_hycan",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/hycan.png"
+    },
+    {
+      "name": "Dark_icbc",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/icbc.png"
+    },
+    {
+      "name": "Dark_idaily",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/idaily.png"
+    },
+    {
+      "name": "Dark_IE",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/IE.png"
+    },
+    {
+      "name": "Dark_IEPL",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/IEPL.png"
+    },
+    {
+      "name": "Dark_Imm",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Imm.png"
+    },
+    {
+      "name": "Dark_IN",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/IN.png"
+    },
+    {
+      "name": "Dark_Instagram",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Instagram.png"
+    },
+    {
+      "name": "Dark_IPLC",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/IPLC.png"
+    },
+    {
+      "name": "Dark_iQIYI",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/iQIYI.png"
+    },
+    {
+      "name": "Dark_IT",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/IT.png"
+    },
+    {
+      "name": "Dark_ithome",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/ithome.png"
+    },
+    {
+      "name": "Dark_ITV",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/ITV.png"
+    },
+    {
+      "name": "Dark_jd",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/jd.png"
+    },
+    {
+      "name": "Dark_jdczf",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/jdczf.png"
+    },
+    {
+      "name": "Dark_jddj",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/jddj.png"
+    },
+    {
+      "name": "Dark_jdds",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/jdds.png"
+    },
+    {
+      "name": "Dark_jegotrip",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/jegotrip.png"
+    },
+    {
+      "name": "Dark_jingxi",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/jingxi.png"
+    },
+    {
+      "name": "Dark_jiumu",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/jiumu.png"
+    },
+    {
+      "name": "Dark_JOOX",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/JOOX.png"
+    },
+    {
+      "name": "Dark_JP",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/JP.png"
+    },
+    {
+      "name": "Dark_jrtt",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/jrtt.png"
+    },
+    {
+      "name": "Dark_Kache",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Kache.png"
+    },
+    {
+      "name": "Dark_Kafka",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Kafka.png"
+    },
+    {
+      "name": "Dark_Kedou",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Kedou.png"
+    },
+    {
+      "name": "Dark_KKBOX",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/KKBOX.png"
+    },
+    {
+      "name": "Dark_KKTV",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/KKTV.png"
+    },
+    {
+      "name": "Dark_KR",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/KR.png"
+    },
+    {
+      "name": "Dark_Kuai",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Kuai.png"
+    },
+    {
+      "name": "Dark_KuaiKan",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/KuaiKan.png"
+    },
+    {
+      "name": "Dark_kuaishou",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/kuaishou.png"
+    },
+    {
+      "name": "Dark_LINE-TV",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/LINE-TV.png"
+    },
+    {
+      "name": "Dark_LiTV",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/LiTV.png"
+    },
+    {
+      "name": "Dark_liwo",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/liwo.png"
+    },
+    {
+      "name": "Dark_LiYing",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/LiYing.png"
+    },
+    {
+      "name": "Dark_lkyl",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/lkyl.png"
+    },
+    {
+      "name": "Dark_lol",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/lol.png"
+    },
+    {
+      "name": "Dark_loon",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/loon.png"
+    },
+    {
+      "name": "Dark_LT",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/LT.png"
+    },
+    {
+      "name": "Dark_LV",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/LV.png"
+    },
+    {
+      "name": "Dark_lxhealth",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/lxhealth.png"
+    },
+    {
+      "name": "Dark_lxsj",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/lxsj.png"
+    },
+    {
+      "name": "Dark_manga",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/manga.png"
+    },
+    {
+      "name": "Dark_maomicd",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/maomicd.png"
+    },
+    {
+      "name": "Dark_maoyan",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/maoyan.png"
+    },
+    {
+      "name": "Dark_Maying",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Maying.png"
+    },
+    {
+      "name": "Dark_mcdd",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/mcdd.png"
+    },
+    {
+      "name": "Dark_MDSS",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/MDSS.png"
+    },
+    {
+      "name": "Dark_meituan",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/meituan.png"
+    },
+    {
+      "name": "Dark_MGNB",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/MGNB.png"
+    },
+    {
+      "name": "Dark_mgtv",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/mgtv.png"
+    },
+    {
+      "name": "Dark_Miao",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Miao.png"
+    },
+    {
+      "name": "Dark_Mickey",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Mickey.png"
+    },
+    {
+      "name": "Dark_Microsoft",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Microsoft.png"
+    },
+    {
+      "name": "Dark_midu",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/midu.png"
+    },
+    {
+      "name": "Dark_mihoyo",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/mihoyo.png"
+    },
+    {
+      "name": "Dark_Mimemi",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Mimemi.png"
+    },
+    {
+      "name": "Dark_mini",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/mini.png"
+    },
+    {
+      "name": "Dark_MO",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/MO.png"
+    },
+    {
+      "name": "Dark_moji",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/moji.png"
+    },
+    {
+      "name": "Dark_momo",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/momo.png"
+    },
+    {
+      "name": "Dark_MovieCalendar",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/MovieCalendar.png"
+    },
+    {
+      "name": "Dark_Muchang",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Muchang.png"
+    },
+    {
+      "name": "Dark_muchong",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/muchong.png"
+    },
+    {
+      "name": "Dark_My5",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/My5.png"
+    },
+    {
+      "name": "Dark_mydigit",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/mydigit.png"
+    },
+    {
+      "name": "Dark_mygmc",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/mygmc.png"
+    },
+    {
+      "name": "Dark_myTV-SUPER",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/myTV-SUPER.png"
+    },
+    {
+      "name": "Dark_Naixue",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Naixue.png"
+    },
+    {
+      "name": "Dark_nanoPort",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/nanoPort.png"
+    },
+    {
+      "name": "Dark_nasa",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/nasa.png"
+    },
+    {
+      "name": "Dark_Netease",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Netease.png"
+    },
+    {
+      "name": "Dark_neteasemusic",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/neteasemusic.png"
+    },
+    {
+      "name": "Dark_neteasenews",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/neteasenews.png"
+    },
+    {
+      "name": "Dark_Netflix-W",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Netflix-W.png"
+    },
+    {
+      "name": "Dark_Netflix",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Netflix.png"
+    },
+    {
+      "name": "Dark_Nex",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Nex.png"
+    },
+    {
+      "name": "Dark_nfzm",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/nfzm.png"
+    },
+    {
+      "name": "Dark_nga",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/nga.png"
+    },
+    {
+      "name": "Dark_niconico",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/niconico.png"
+    },
+    {
+      "name": "Dark_nio",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/nio.png"
+    },
+    {
+      "name": "Dark_NL",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/NL.png"
+    },
+    {
+      "name": "Dark_northCN",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/northCN.png"
+    },
+    {
+      "name": "Dark_northeast",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/northeast.png"
+    },
+    {
+      "name": "Dark_noteyoudao",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/noteyoudao.png"
+    },
+    {
+      "name": "Dark_Now-E",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Now-E.png"
+    },
+    {
+      "name": "Dark_NOWLIVE",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/NOWLIVE.png"
+    },
+    {
+      "name": "Dark_Np",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Np.png"
+    },
+    {
+      "name": "Dark_NSFW",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/NSFW.png"
+    },
+    {
+      "name": "Dark_Nucleus",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Nucleus.png"
+    },
+    {
+      "name": "Dark_Oclean",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Oclean.png"
+    },
+    {
+      "name": "Dark_OneDrive",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/OneDrive.png"
+    },
+    {
+      "name": "Dark_Oracle",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Oracle.png"
+    },
+    {
+      "name": "Dark_Orz",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Orz.png"
+    },
+    {
+      "name": "Dark_other",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/other.png"
+    },
+    {
+      "name": "Dark_OvO",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/OvO.png"
+    },
+    {
+      "name": "Dark_Pacifique",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Pacifique.png"
+    },
+    {
+      "name": "Dark_pagoda",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/pagoda.png"
+    },
+    {
+      "name": "Dark_Pandora",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Pandora.png"
+    },
+    {
+      "name": "Dark_Paoluz",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Paoluz.png"
+    },
+    {
+      "name": "Dark_Paypal",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Paypal.png"
+    },
+    {
+      "name": "Dark_PBS",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/PBS.png"
+    },
+    {
+      "name": "Dark_Personal",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Personal.png"
+    },
+    {
+      "name": "Dark_PH",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/PH.png"
+    },
+    {
+      "name": "Dark_Piao",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Piao.png"
+    },
+    {
+      "name": "Dark_PL",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/PL.png"
+    },
+    {
+      "name": "Dark_plus",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/plus.png"
+    },
+    {
+      "name": "Dark_Pornhub-W",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Pornhub-W.png"
+    },
+    {
+      "name": "Dark_Pornhub",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Pornhub.png"
+    },
+    {
+      "name": "Dark_Prime-Video",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Prime-Video.png"
+    },
+    {
+      "name": "Dark_Privacy",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Privacy.png"
+    },
+    {
+      "name": "Dark_proxy",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/proxy.png"
+    },
+    {
+      "name": "Dark_Prpr",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Prpr.png"
+    },
+    {
+      "name": "Dark_PSN",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/PSN.png"
+    },
+    {
+      "name": "Dark_pupu",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/pupu.png"
+    },
+    {
+      "name": "Dark_qczj",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/qczj.png"
+    },
+    {
+      "name": "Dark_qimao",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/qimao.png"
+    },
+    {
+      "name": "Dark_qktx",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/qktx.png"
+    },
+    {
+      "name": "Dark_qkyl",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/qkyl.png"
+    },
+    {
+      "name": "Dark_qmkg",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/qmkg.png"
+    },
+    {
+      "name": "Dark_QQ",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/QQ.png"
+    },
+    {
+      "name": "Dark_qqmusic",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/qqmusic.png"
+    },
+    {
+      "name": "Dark_QQRead",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/QQRead.png"
+    },
+    {
+      "name": "Dark_qqvip",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/qqvip.png"
+    },
+    {
+      "name": "Dark_qtt",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/qtt.png"
+    },
+    {
+      "name": "Dark_quanX",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/quanX.png"
+    },
+    {
+      "name": "Dark_qunar",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/qunar.png"
+    },
+    {
+      "name": "Dark_quwalk",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/quwalk.png"
+    },
+    {
+      "name": "Dark_reject",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/reject.png"
+    },
+    {
+      "name": "Dark_Renzhe",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Renzhe.png"
+    },
+    {
+      "name": "Dark_RIP",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/RIP.png"
+    },
+    {
+      "name": "Dark_Rookie",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Rookie.png"
+    },
+    {
+      "name": "Dark_roundrobin",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/roundrobin.png"
+    },
+    {
+      "name": "Dark_rrtv",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/rrtv.png"
+    },
+    {
+      "name": "Dark_RU",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/RU.png"
+    },
+    {
+      "name": "Dark_SaySS",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/SaySS.png"
+    },
+    {
+      "name": "Dark_Scholar",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Scholar.png"
+    },
+    {
+      "name": "Dark_SCTC",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/SCTC.png"
+    },
+    {
+      "name": "Dark_sdc",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/sdc.png"
+    },
+    {
+      "name": "Dark_SE",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/SE.png"
+    },
+    {
+      "name": "Dark_sfexpress",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/sfexpress.png"
+    },
+    {
+      "name": "Dark_SG",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/SG.png"
+    },
+    {
+      "name": "Dark_shadowrocket",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/shadowrocket.png"
+    },
+    {
+      "name": "Dark_Shandian",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Shandian.png"
+    },
+    {
+      "name": "Dark_sinanews",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/sinanews.png"
+    },
+    {
+      "name": "Dark_Situ",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Situ.png"
+    },
+    {
+      "name": "Dark_sjdj",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/sjdj.png"
+    },
+    {
+      "name": "Dark_Skicat",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Skicat.png"
+    },
+    {
+      "name": "Dark_smzdm",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/smzdm.png"
+    },
+    {
+      "name": "Dark_Socloud",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Socloud.png"
+    },
+    {
+      "name": "Dark_SONY",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/SONY.png"
+    },
+    {
+      "name": "Dark_SoundCloud",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/SoundCloud.png"
+    },
+    {
+      "name": "Dark_southCN",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/southCN.png"
+    },
+    {
+      "name": "Dark_southwest",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/southwest.png"
+    },
+    {
+      "name": "Dark_Spotify",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Spotify.png"
+    },
+    {
+      "name": "Dark_SS",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/SS.png"
+    },
+    {
+      "name": "Dark_ssid",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/ssid.png"
+    },
+    {
+      "name": "Dark_SSlinks",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/SSlinks.png"
+    },
+    {
+      "name": "Dark_Ssp",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Ssp.png"
+    },
+    {
+      "name": "Dark_SSR",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/SSR.png"
+    },
+    {
+      "name": "Dark_stash",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/stash.png"
+    },
+    {
+      "name": "Dark_static",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/static.png"
+    },
+    {
+      "name": "Dark_STC",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/STC.png"
+    },
+    {
+      "name": "Dark_steam",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/steam.png"
+    },
+    {
+      "name": "Dark_Streaming",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Streaming.png"
+    },
+    {
+      "name": "Dark_StreamingCN",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/StreamingCN.png"
+    },
+    {
+      "name": "Dark_StreamingSE",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/StreamingSE.png"
+    },
+    {
+      "name": "Dark_studygolang",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/studygolang.png"
+    },
+    {
+      "name": "Dark_Suda",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Suda.png"
+    },
+    {
+      "name": "Dark_Sun",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Sun.png"
+    },
+    {
+      "name": "Dark_suning",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/suning.png"
+    },
+    {
+      "name": "Dark_surge",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/surge.png"
+    },
+    {
+      "name": "Dark_SWCloud",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/SWCloud.png"
+    },
+    {
+      "name": "Dark_TaiWanGood",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/TaiWanGood.png"
+    },
+    {
+      "name": "Dark_Team",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Team.png"
+    },
+    {
+      "name": "Dark_telecominfinty",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/telecominfinty.png"
+    },
+    {
+      "name": "Dark_Telegram",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Telegram.png"
+    },
+    {
+      "name": "Dark_testflight",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/testflight.png"
+    },
+    {
+      "name": "Dark_tgpic",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/tgpic.png"
+    },
+    {
+      "name": "Dark_TH",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/TH.png"
+    },
+    {
+      "name": "Dark_thg",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/thg.png"
+    },
+    {
+      "name": "Dark_Thunder",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Thunder.png"
+    },
+    {
+      "name": "Dark_TIDAL",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/TIDAL.png"
+    },
+    {
+      "name": "Dark_tieba",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/tieba.png"
+    },
+    {
+      "name": "Dark_TikTok",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/TikTok.png"
+    },
+    {
+      "name": "Dark_time",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/time.png"
+    },
+    {
+      "name": "Dark_tongc",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/tongc.png"
+    },
+    {
+      "name": "Dark_Touhou",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Touhou.png"
+    },
+    {
+      "name": "Dark_TR",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/TR.png"
+    },
+    {
+      "name": "Dark_translate",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/translate.png"
+    },
+    {
+      "name": "Dark_Trojan",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Trojan.png"
+    },
+    {
+      "name": "Dark_ttwkxcx",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/ttwkxcx.png"
+    },
+    {
+      "name": "Dark_tuhu",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/tuhu.png"
+    },
+    {
+      "name": "Dark_TW",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/TW.png"
+    },
+    {
+      "name": "Dark_Twich",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Twich.png"
+    },
+    {
+      "name": "Dark_Twitter",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Twitter.png"
+    },
+    {
+      "name": "Dark_txnews",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/txnews.png"
+    },
+    {
+      "name": "Dark_UA",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/UA.png"
+    },
+    {
+      "name": "Dark_UK",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/UK.png"
+    },
+    {
+      "name": "Dark_umer",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/umer.png"
+    },
+    {
+      "name": "Dark_umetrip",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/umetrip.png"
+    },
+    {
+      "name": "Dark_UN",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/UN.png"
+    },
+    {
+      "name": "Dark_Unicorn",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Unicorn.png"
+    },
+    {
+      "name": "Dark_unipay",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/unipay.png"
+    },
+    {
+      "name": "Dark_Unlocked",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Unlocked.png"
+    },
+    {
+      "name": "Dark_US",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/US.png"
+    },
+    {
+      "name": "Dark_v2ex",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/v2ex.png"
+    },
+    {
+      "name": "Dark_V2ray",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/V2ray.png"
+    },
+    {
+      "name": "Dark_V2tun",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/V2tun.png"
+    },
+    {
+      "name": "Dark_videoqq",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/videoqq.png"
+    },
+    {
+      "name": "Dark_ViuTV",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/ViuTV.png"
+    },
+    {
+      "name": "Dark_VN",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/VN.png"
+    },
+    {
+      "name": "Dark_Vpn",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Vpn.png"
+    },
+    {
+      "name": "Dark_Vultr",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Vultr.png"
+    },
+    {
+      "name": "Dark_Wallless",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Wallless.png"
+    },
+    {
+      "name": "Dark_wanda",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/wanda.png"
+    },
+    {
+      "name": "Dark_weather",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/weather.png"
+    },
+    {
+      "name": "Dark_weibo",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/weibo.png"
+    },
+    {
+      "name": "Dark_WestData",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/WestData.png"
+    },
+    {
+      "name": "Dark_WIFI",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/WIFI.png"
+    },
+    {
+      "name": "Dark_wmmeituan",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/wmmeituan.png"
+    },
+    {
+      "name": "Dark_wps",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/wps.png"
+    },
+    {
+      "name": "Dark_wsxq",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/wsxq.png"
+    },
+    {
+      "name": "Dark_wxdaka",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/wxdaka.png"
+    },
+    {
+      "name": "Dark_wykl",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/wykl.png"
+    },
+    {
+      "name": "Dark_Xair",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Xair.png"
+    },
+    {
+      "name": "Dark_xiaomiyp",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/xiaomiyp.png"
+    },
+    {
+      "name": "Dark_ximalaya",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/ximalaya.png"
+    },
+    {
+      "name": "Dark_Xingmeng",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Xingmeng.png"
+    },
+    {
+      "name": "Dark_XTunnel",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/XTunnel.png"
+    },
+    {
+      "name": "Dark_xxys",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/xxys.png"
+    },
+    {
+      "name": "Dark_yanxuan",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/yanxuan.png"
+    },
+    {
+      "name": "Dark_yiLi",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/yiLi.png"
+    },
+    {
+      "name": "Dark_YK",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/YK.png"
+    },
+    {
+      "name": "Dark_ymatou",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/ymatou.png"
+    },
+    {
+      "name": "Dark_youth",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/youth.png"
+    },
+    {
+      "name": "Dark_YouTube-W",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/YouTube-W.png"
+    },
+    {
+      "name": "Dark_YouTube",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/YouTube.png"
+    },
+    {
+      "name": "Dark_Ytoo",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Ytoo.png"
+    },
+    {
+      "name": "Dark_Yunyi",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Yunyi.png"
+    },
+    {
+      "name": "Dark_Ywhl",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Ywhl.png"
+    },
+    {
+      "name": "Dark_yzkb",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/yzkb.png"
+    },
+    {
+      "name": "Dark_ZA",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/ZA.png"
+    },
+    {
+      "name": "Dark_zaker",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/zaker.png"
+    },
+    {
+      "name": "Dark_Zhs",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/Zhs.png"
+    },
+    {
+      "name": "Dark_zimuzu",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/zimuzu.png"
+    },
+    {
+      "name": "Dark_ZMTeacher",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/ZMTeacher.png"
+    },
+    {
+      "name": "Dark_zongheng",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/zongheng.png"
+    },
+    {
+      "name": "Dark_zscdb",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/zscdb.png"
+    },
+    {
+      "name": "Dark_zsfc",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/zsfc.png"
+    },
+    {
+      "name": "Dark_zxhc",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/zxhc.png"
+    },
+    {
+      "name": "Dark_zymk",
+      "url": "https://fastly.jsdelivr.net/gh/Orz-3/mini@master/Alpha/zymk.png"
+    }
+  ]
+}

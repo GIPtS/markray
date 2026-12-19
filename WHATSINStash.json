@@ -1,0 +1,614 @@
+{
+  "name": "WHATSINStash",
+  "description": "Design by shindgewongxj",
+  "icons": [
+    {
+      "name": "$tash",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/$tash.png"
+    },
+    {
+      "name": "adguard",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/adguard.png"
+    },
+    {
+      "name": "anthropic",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/anthropic.png"
+    },
+    {
+      "name": "apple",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/apple.png"
+    },
+    {
+      "name": "appleappstore",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/appleappstore.png"
+    },
+    {
+      "name": "applearcade",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/applearcade.png"
+    },
+    {
+      "name": "applebooks",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/applebooks.png"
+    },
+    {
+      "name": "appleclassic",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/appleclassic.png"
+    },
+    {
+      "name": "applefacetime",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/applefacetime.png"
+    },
+    {
+      "name": "applegamecenter",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/applegamecenter.png"
+    },
+    {
+      "name": "applehome",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/applehome.png"
+    },
+    {
+      "name": "appleicloud",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/appleicloud.png"
+    },
+    {
+      "name": "appleitunesstore",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/appleitunesstore.png"
+    },
+    {
+      "name": "applemail",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/applemail.png"
+    },
+    {
+      "name": "applemessages",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/applemessages.png"
+    },
+    {
+      "name": "applemusic",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/applemusic.png"
+    },
+    {
+      "name": "applenews",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/applenews.png"
+    },
+    {
+      "name": "appleoriginal",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/appleoriginal.png"
+    },
+    {
+      "name": "applesafari",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/applesafari.png"
+    },
+    {
+      "name": "applespringloaded",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/applespringloaded.png"
+    },
+    {
+      "name": "applewallet",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/applewallet.png"
+    },
+    {
+      "name": "appleweather",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/appleweather.png"
+    },
+    {
+      "name": "applewwdc23",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/applewwdc23.png"
+    },
+    {
+      "name": "atomlantiscloud",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/atomlantiscloud.png"
+    },
+    {
+      "name": "aws",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/aws.png"
+    },
+    {
+      "name": "azure",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/azure.png"
+    },
+    {
+      "name": "baidu",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/baidu.png"
+    },
+    {
+      "name": "betahub",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/betahub.png"
+    },
+    {
+      "name": "bigben",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/bigben.png"
+    },
+    {
+      "name": "bilibili",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/bilibili.png"
+    },
+    {
+      "name": "bilibilitv",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/bilibilitv.png"
+    },
+    {
+      "name": "bing",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/bing.png"
+    },
+    {
+      "name": "blinkload",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/blinkload.png"
+    },
+    {
+      "name": "blinkloadB",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/blinkloadB.png"
+    },
+    {
+      "name": "brandenburggate",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/brandenburggate.png"
+    },
+    {
+      "name": "categoryballoon",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categoryballoon.png"
+    },
+    {
+      "name": "categorybike",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categorybike.png"
+    },
+    {
+      "name": "categorybook",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categorybook.png"
+    },
+    {
+      "name": "categorybriefcase",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categorybriefcase.png"
+    },
+    {
+      "name": "categorycalculator",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categorycalculator.png"
+    },
+    {
+      "name": "categorycatalog",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categorycatalog.png"
+    },
+    {
+      "name": "categoryfood",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categoryfood.png"
+    },
+    {
+      "name": "categoryglobe",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categoryglobe.png"
+    },
+    {
+      "name": "categorylifestyle",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categorylifestyle.png"
+    },
+    {
+      "name": "categorymagazine",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categorymagazine.png"
+    },
+    {
+      "name": "categorymedical",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categorymedical.png"
+    },
+    {
+      "name": "categorymusic",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categorymusic.png"
+    },
+    {
+      "name": "categorynavigation",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categorynavigation.png"
+    },
+    {
+      "name": "categorynetworking",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categorynetworking.png"
+    },
+    {
+      "name": "categorynews",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categorynews.png"
+    },
+    {
+      "name": "categoryphoto",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categoryphoto.png"
+    },
+    {
+      "name": "categorypig",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categorypig.png"
+    },
+    {
+      "name": "categorypolygon",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categorypolygon.png"
+    },
+    {
+      "name": "categorypopcorn",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categorypopcorn.png"
+    },
+    {
+      "name": "categoryproductivity",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categoryproductivity.png"
+    },
+    {
+      "name": "categoryresearch",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categoryresearch.png"
+    },
+    {
+      "name": "categoryshopping",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categoryshopping.png"
+    },
+    {
+      "name": "categorysports",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categorysports.png"
+    },
+    {
+      "name": "categorytravel",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categorytravel.png"
+    },
+    {
+      "name": "categoryweather",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/categoryweather.png"
+    },
+    {
+      "name": "chiangkaishekmemorialhouse",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/chiangkaishekmemorialhouse.png"
+    },
+    {
+      "name": "christtheredeemer",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/christtheredeemer.png"
+    },
+    {
+      "name": "cisco",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/cisco.png"
+    },
+    {
+      "name": "cloudflare",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/cloudflare.png"
+    },
+    {
+      "name": "cntower",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/cntower.png"
+    },
+    {
+      "name": "colosseum",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/colosseum.png"
+    },
+    {
+      "name": "degyax1",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/degyax1.png"
+    },
+    {
+      "name": "degyax2",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/degyax2.png"
+    },
+    {
+      "name": "degyax3",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/degyax3.png"
+    },
+    {
+      "name": "degyax4QvtamaX",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/degyax4QvtamaX.png"
+    },
+    {
+      "name": "degyaxminimal4QvtamaX",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/degyaxminimal4QvtamaX.png"
+    },
+    {
+      "name": "disneyplus",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/disneyplus.png"
+    },
+    {
+      "name": "dlercloud",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/dlercloud.png"
+    },
+    {
+      "name": "dots",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/dots.png"
+    },
+    {
+      "name": "eiffeltower",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/eiffeltower.png"
+    },
+    {
+      "name": "fallback",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/fallback.png"
+    },
+    {
+      "name": "fastcloud",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/fastcloud.png"
+    },
+    {
+      "name": "fishchips",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/fishchips.png"
+    },
+    {
+      "name": "fishchips0",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/fishchips0.png"
+    },
+    {
+      "name": "fishchips1",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/fishchips1.png"
+    },
+    {
+      "name": "fishchips2",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/fishchips2.png"
+    },
+    {
+      "name": "fishport",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/fishport.png"
+    },
+    {
+      "name": "friestash",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/friestash.png"
+    },
+    {
+      "name": "gcp",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/gcp.png"
+    },
+    {
+      "name": "glados",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/glados.png"
+    },
+    {
+      "name": "google",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/google.png"
+    },
+    {
+      "name": "gyeongbokgungpalace",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/gyeongbokgungpalace.png"
+    },
+    {
+      "name": "hogwarts",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/hogwarts.png"
+    },
+    {
+      "name": "hulu",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/hulu.png"
+    },
+    {
+      "name": "infiniport",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/infiniport.png"
+    },
+    {
+      "name": "ipinfo",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/ipinfo.png"
+    },
+    {
+      "name": "iringo",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/iringo.png"
+    },
+    {
+      "name": "leaningtowerofpisa",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/leaningtowerofpisa.png"
+    },
+    {
+      "name": "linkedin",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/linkedin.png"
+    },
+    {
+      "name": "loadbalance",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/loadbalance.png"
+    },
+    {
+      "name": "londoneye",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/londoneye.png"
+    },
+    {
+      "name": "loon",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/loon.png"
+    },
+    {
+      "name": "merlion",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/merlion.png"
+    },
+    {
+      "name": "meta",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/meta.png"
+    },
+    {
+      "name": "microsoft",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/microsoft.png"
+    },
+    {
+      "name": "nationalmonument",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/nationalmonument.png"
+    },
+    {
+      "name": "netflix",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/netflix.png"
+    },
+    {
+      "name": "obeliscodebuenosaires",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/obeliscodebuenosaires.png"
+    },
+    {
+      "name": "openai",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/openai.png"
+    },
+    {
+      "name": "openit",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/openit.png"
+    },
+    {
+      "name": "oracle",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/oracle.png"
+    },
+    {
+      "name": "petronastowers",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/petronastowers.png"
+    },
+    {
+      "name": "playstation",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/playstation.png"
+    },
+    {
+      "name": "primevideo",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/primevideo.png"
+    },
+    {
+      "name": "relay",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/relay.png"
+    },
+    {
+      "name": "riotgames",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/riotgames.png"
+    },
+    {
+      "name": "ruinsofsaintpauls",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/ruinsofsaintpauls.png"
+    },
+    {
+      "name": "saintbasilscathedral",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/saintbasilscathedral.png"
+    },
+    {
+      "name": "select",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/select.png"
+    },
+    {
+      "name": "skylines",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/skylines.png"
+    },
+    {
+      "name": "spotify",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/spotify.png"
+    },
+    {
+      "name": "stashflight",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/stashflight.png"
+    },
+    {
+      "name": "statueofliberty",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/statueofliberty.png"
+    },
+    {
+      "name": "stonehenge",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/stonehenge.png"
+    },
+    {
+      "name": "substore",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/substore.png"
+    },
+    {
+      "name": "sultanahmedmosque",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/sultanahmedmosque.png"
+    },
+    {
+      "name": "switch",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/switch.png"
+    },
+    {
+      "name": "sydneyoperahouse",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/sydneyoperahouse.png"
+    },
+    {
+      "name": "taipei101",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/taipei101.png"
+    },
+    {
+      "name": "tajmahal",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/tajmahal.png"
+    },
+    {
+      "name": "telegram",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/telegram.png"
+    },
+    {
+      "name": "tencent",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/tencent.png"
+    },
+    {
+      "name": "tencentcloud",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/tencentcloud.png"
+    },
+    {
+      "name": "texon",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/texon.png"
+    },
+    {
+      "name": "texonhead",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/texonhead.png"
+    },
+    {
+      "name": "texonslab",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/texonslab.png"
+    },
+    {
+      "name": "thefederalassembly",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/thefederalassembly.png"
+    },
+    {
+      "name": "thegreatwall",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/thegreatwall.png"
+    },
+    {
+      "name": "thewhitehouse",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/thewhitehouse.png"
+    },
+    {
+      "name": "threads",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/threads.png"
+    },
+    {
+      "name": "tiktok",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/tiktok.png"
+    },
+    {
+      "name": "tinder",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/tinder.png"
+    },
+    {
+      "name": "torii",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/torii.png"
+    },
+    {
+      "name": "twitch",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/twitch.png"
+    },
+    {
+      "name": "twitter",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/twitter.png"
+    },
+    {
+      "name": "urltest",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/urltest.png"
+    },
+    {
+      "name": "v2tun",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/v2tun.png"
+    },
+    {
+      "name": "warp",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/warp.png"
+    },
+    {
+      "name": "warpcomet",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/warpcomet.png"
+    },
+    {
+      "name": "wechat",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/wechat.png"
+    },
+    {
+      "name": "weibo",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/weibo.png"
+    },
+    {
+      "name": "whatsinstash",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/whatsinstash.png"
+    },
+    {
+      "name": "wireguard",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/wireguard.png"
+    },
+    {
+      "name": "x",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/x.png"
+    },
+    {
+      "name": "xbox",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/xbox.png"
+    },
+    {
+      "name": "youtube",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/youtube.png"
+    },
+    {
+      "name": "zhihu",
+      "url": "https://fastly.jsdelivr.net/gh/shindgewongxj/WHATSINStash@main/icon/zhihu.png"
+    }
+  ]
+}
